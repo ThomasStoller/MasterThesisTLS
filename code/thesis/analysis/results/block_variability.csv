@@ -1,105 +1,105 @@
 exp,label,block,frame,macro_f1,mcc
-E1 apple same,group_label_multi,0,left out block,0.9167714405106503,0.8997717971349856
-E1 apple same,group_label_multi,0,transfer,0.4054137059159643,0.2680500800578145
-E1 apple same,group_label_multi,1,left out block,0.8873025921456632,0.8754512080745798
-E1 apple same,group_label_multi,1,transfer,0.40859053972931,0.23647896471943708
-E1 apple same,group_label_multi,2,left out block,0.909448476831659,0.9005292944048942
-E1 apple same,group_label_multi,2,transfer,0.39859205023006217,0.2640326274117049
-E1 apple same,group_label_multi,3,left out block,0.8982807499637122,0.8931922215536605
-E1 apple same,group_label_multi,3,transfer,0.4322881088569011,0.269595705866974
-E1 apple same,group_label_multi,4,left out block,0.8712647367866508,0.8423653825252206
-E1 apple same,group_label_multi,4,transfer,0.4163312637578547,0.29127752444856736
-E1 apple same,group_label,0,left out block,0.9996452766316724,0.9992907769021998
-E1 apple same,group_label,0,transfer,0.6491983868340602,0.3607479645678159
-E1 apple same,group_label,1,left out block,1.0,1.0
-E1 apple same,group_label,1,transfer,0.6402627222046793,0.34577441245883495
-E1 apple same,group_label,2,left out block,0.9999819847987279,0.9999639702465389
-E1 apple same,group_label,2,transfer,0.6201285053137774,0.3194953413814257
-E1 apple same,group_label,3,left out block,0.9999832513150428,0.9999665031911126
-E1 apple same,group_label,3,transfer,0.6279545925492386,0.3299158738043375
-E1 apple same,group_label,4,left out block,0.9945967437941552,0.9892515640032222
-E1 apple same,group_label,4,transfer,0.6277437716887532,0.3305727852550675
-E2 apple diff,group_label_multi,0,left out block,0.8785902854595173,0.8364854068901895
-E2 apple diff,group_label_multi,0,transfer,0.4700002109346592,0.3025628082539599
-E2 apple diff,group_label_multi,1,left out block,0.9170976749397628,0.8752362521313418
-E2 apple diff,group_label_multi,1,transfer,0.4899675504369567,0.3100893522427186
-E2 apple diff,group_label_multi,2,left out block,0.9411271766887653,0.9085134333115512
-E2 apple diff,group_label_multi,2,transfer,0.488107969397084,0.31761541724364734
-E2 apple diff,group_label_multi,3,left out block,0.9037521427540994,0.8653183755041675
-E2 apple diff,group_label_multi,3,transfer,0.48573654339973316,0.3276342114480023
-E2 apple diff,group_label_multi,4,left out block,0.9230875747184583,0.8827608318751844
-E2 apple diff,group_label_multi,4,transfer,0.405883300471541,0.21905651758402347
-E2 apple diff,group_label,0,left out block,0.9929386442556305,0.9859353005448084
-E2 apple diff,group_label,0,transfer,0.6222219424307214,0.3299752979271309
-E2 apple diff,group_label,1,left out block,0.9944817678336237,0.9889636641315468
-E2 apple diff,group_label,1,transfer,0.6016177765762938,0.29212031615452355
-E2 apple diff,group_label,2,left out block,0.998099968358187,0.9961999372426696
-E2 apple diff,group_label,2,transfer,0.6087494371600707,0.30941346374072076
-E2 apple diff,group_label,3,left out block,0.9992436189509709,0.9984872649617694
-E2 apple diff,group_label,3,transfer,0.6065942775693437,0.3064356120756782
-E2 apple diff,group_label,4,left out block,0.9986120306007968,0.9972245670907267
-E2 apple diff,group_label,4,transfer,0.6009757298478378,0.29966366511808634
-E3 samsung same,group_label_multi,0,left out block,0.9419408771136514,0.8992847324971909
-E3 samsung same,group_label_multi,0,transfer,0.5101187805866566,0.35803267202659567
-E3 samsung same,group_label_multi,1,left out block,0.9918071573058139,0.9893408658135907
-E3 samsung same,group_label_multi,1,transfer,0.47337129846612885,0.30211045981061274
-E3 samsung same,group_label_multi,2,left out block,0.9921324514419608,0.989289614905142
-E3 samsung same,group_label_multi,2,transfer,0.4791969345517049,0.3115515345932139
-E3 samsung same,group_label_multi,3,left out block,0.9923465371828125,0.9911135404577875
-E3 samsung same,group_label_multi,3,transfer,0.4669212574720947,0.29105893834208557
-E3 samsung same,group_label_multi,4,left out block,0.9923064716483951,0.9899952502249427
-E3 samsung same,group_label_multi,4,transfer,0.4675997123402413,0.29466792454513224
-E3 samsung same,group_label,0,left out block,0.9710191083095405,0.9434655317492752
-E3 samsung same,group_label,0,transfer,0.6505488682378024,0.3779235719776779
-E3 samsung same,group_label,1,left out block,0.9954720793279399,0.9909643456990257
-E3 samsung same,group_label,1,transfer,0.6691361934323868,0.3766933458652825
-E3 samsung same,group_label,2,left out block,0.9978488280917207,0.9957000091253031
-E3 samsung same,group_label,2,transfer,0.6806229678964822,0.39610950294723907
-E3 samsung same,group_label,3,left out block,0.9983110478848569,0.9966223063955787
-E3 samsung same,group_label,3,transfer,0.6739656441384307,0.38630832544511023
-E3 samsung same,group_label,4,left out block,0.9980402418787486,0.9960805380748051
-E3 samsung same,group_label,4,transfer,0.6624639082065178,0.37029028303700195
-E4 samsung diff,group_label_multi,0,left out block,0.9945635215166805,0.9947552101185072
-E4 samsung diff,group_label_multi,0,transfer,0.6695498708057642,0.6139402484715593
-E4 samsung diff,group_label_multi,1,left out block,0.9905594498577001,0.9857159645443455
-E4 samsung diff,group_label_multi,1,transfer,0.5932099719433253,0.46320293879138874
-E4 samsung diff,group_label_multi,2,left out block,0.9928141100765598,0.9912374364880253
-E4 samsung diff,group_label_multi,2,transfer,0.5993856032327534,0.4536006073266382
-E4 samsung diff,group_label_multi,3,left out block,0.9933368817857153,0.9924336351727097
-E4 samsung diff,group_label_multi,3,transfer,0.6010887917626998,0.4644664955257528
-E4 samsung diff,group_label_multi,4,left out block,0.9916510091237846,0.9896344177377572
-E4 samsung diff,group_label_multi,4,transfer,0.575402807412638,0.39466563583054626
-E4 samsung diff,group_label,0,left out block,0.9986625865336067,0.9973258579146339
-E4 samsung diff,group_label,0,transfer,0.7784507122966514,0.617622083435523
-E4 samsung diff,group_label,1,left out block,0.9970423627633497,0.994086022922002
-E4 samsung diff,group_label,1,transfer,0.7207493594544461,0.5393530636417049
-E4 samsung diff,group_label,2,left out block,0.9990375139950716,0.9980750359781958
-E4 samsung diff,group_label,2,transfer,0.8155910422894674,0.6753966446571285
-E4 samsung diff,group_label,3,left out block,0.9974832452184927,0.9949706503857209
-E4 samsung diff,group_label,3,transfer,0.7416342190556591,0.5660253527984137
-E4 samsung diff,group_label,4,left out block,0.9981058936710732,0.9962121278229756
-E4 samsung diff,group_label,4,transfer,0.8156929553123866,0.6756923279448672
-E5 mixed same,group_label_multi,0,left out block,0.9193431125707742,0.8799306862970053
-E5 mixed same,group_label_multi,0,transfer,0.3645589816612385,0.05949217399143245
-E5 mixed same,group_label_multi,1,left out block,0.9329341376350341,0.9011897030121037
-E5 mixed same,group_label_multi,1,transfer,0.4779941553401243,0.2086737543521141
-E5 mixed same,group_label_multi,2,left out block,0.9112207483573233,0.866057509759325
-E5 mixed same,group_label_multi,2,transfer,0.4765215197742761,0.2365966698803639
-E5 mixed same,group_label,0,left out block,0.9350283984392054,0.8714109037921804
-E5 mixed same,group_label,0,transfer,0.6330821454155409,0.35358741415309997
-E5 mixed same,group_label,1,left out block,0.92890662506865,0.8587697980082822
-E5 mixed same,group_label,1,transfer,0.6362867093873602,0.38164628690330865
-E5 mixed same,group_label,2,left out block,0.9128591163184557,0.8267456264794569
-E5 mixed same,group_label,2,transfer,0.6678029917550792,0.4230751075785106
-E6 mixed diff,group_label_multi,0,left out block,0.8497311962931507,0.7923630581153287
-E6 mixed diff,group_label_multi,0,transfer,0.4876202862308105,0.326302829828117
-E6 mixed diff,group_label_multi,1,left out block,0.9305629974155142,0.8965748307939989
-E6 mixed diff,group_label_multi,1,transfer,0.5327225439377802,0.3215429687856729
-E6 mixed diff,group_label_multi,2,left out block,0.9345642450235893,0.9033352071315234
-E6 mixed diff,group_label_multi,2,transfer,0.5238751765417908,0.3274865934879785
-E6 mixed diff,group_label,0,left out block,0.899603841861907,0.8145657860298968
-E6 mixed diff,group_label,0,transfer,0.6053023495156983,0.34155318243473676
-E6 mixed diff,group_label,1,left out block,0.936965660863303,0.8740224316482463
-E6 mixed diff,group_label,1,transfer,0.6441536206126737,0.3951257085290826
-E6 mixed diff,group_label,2,left out block,0.9347201965104435,0.8721612958769166
-E6 mixed diff,group_label,2,transfer,0.6894012747049352,0.4568982552950266
+E1 apple same,group_label_multi,0,left out block,0.916212351326756,0.8993030024014074
+E1 apple same,group_label_multi,0,transfer,0.39453802353746736,0.26557987390405025
+E1 apple same,group_label_multi,1,left out block,0.8999237874270619,0.8890697524645725
+E1 apple same,group_label_multi,1,transfer,0.4310611937549649,0.2791975244966586
+E1 apple same,group_label_multi,2,left out block,0.905421965984783,0.8960155514984306
+E1 apple same,group_label_multi,2,transfer,0.4172640044400217,0.2803267315162137
+E1 apple same,group_label_multi,3,left out block,0.9034670473317927,0.8993579382770593
+E1 apple same,group_label_multi,3,transfer,0.39391456098097644,0.22818270678147917
+E1 apple same,group_label_multi,4,left out block,0.8714348516487854,0.841740250028866
+E1 apple same,group_label_multi,4,transfer,0.3972288791284632,0.2503683660013909
+E1 apple same,group_label,0,left out block,0.9996047368181493,0.9992096972660786
+E1 apple same,group_label,0,transfer,0.6988355212765804,0.4336613799649645
+E1 apple same,group_label,1,left out block,0.9998412972828162,0.9996826449305899
+E1 apple same,group_label,1,transfer,0.6576947609543976,0.3724468824900752
+E1 apple same,group_label,2,left out block,0.999972976971788,0.9999459541058481
+E1 apple same,group_label,2,transfer,0.6927438886486083,0.42336774645304653
+E1 apple same,group_label,3,left out block,0.9999162593761197,0.9998325327759761
+E1 apple same,group_label,3,transfer,0.6570632660056532,0.3717589757787629
+E1 apple same,group_label,4,left out block,0.9947029027541253,0.9894616281594232
+E1 apple same,group_label,4,transfer,0.6533839587222956,0.36563809299888705
+E2 apple diff,group_label_multi,0,left out block,0.8771954742153615,0.8347205333541414
+E2 apple diff,group_label_multi,0,transfer,0.5069217252946752,0.3598249755989166
+E2 apple diff,group_label_multi,1,left out block,0.9203025118777077,0.879828324093144
+E2 apple diff,group_label_multi,1,transfer,0.47669922535569514,0.27937910383475484
+E2 apple diff,group_label_multi,2,left out block,0.9427145601902173,0.9109211020865797
+E2 apple diff,group_label_multi,2,transfer,0.4897199849589729,0.297729076044316
+E2 apple diff,group_label_multi,3,left out block,0.9101219208736455,0.872311645772263
+E2 apple diff,group_label_multi,3,transfer,0.4542528295914437,0.2793015491578455
+E2 apple diff,group_label_multi,4,left out block,0.9269893255898478,0.8886230041553144
+E2 apple diff,group_label_multi,4,transfer,0.4931265790112833,0.31525884491360046
+E2 apple diff,group_label,0,left out block,0.9933167057808712,0.9866865755996511
+E2 apple diff,group_label,0,transfer,0.6223603390262074,0.32962120728145816
+E2 apple diff,group_label,1,left out block,0.9943323397205103,0.9886648398766109
+E2 apple diff,group_label,1,transfer,0.5821712725191949,0.27312942812449803
+E2 apple diff,group_label,2,left out block,0.9981324945431573,0.9962649896126037
+E2 apple diff,group_label,2,transfer,0.6643501108417793,0.38854972386776837
+E2 apple diff,group_label,3,left out block,0.9986327445894799,0.9972655500185083
+E2 apple diff,group_label,3,transfer,0.6116054217297959,0.3143861043910414
+E2 apple diff,group_label,4,left out block,0.9982607528980216,0.9965215355312409
+E2 apple diff,group_label,4,transfer,0.5989221033177429,0.2966061936145822
+E3 samsung same,group_label_multi,0,left out block,0.916426821023108,0.8899446112825414
+E3 samsung same,group_label_multi,0,transfer,0.452530879723717,0.2765234757021582
+E3 samsung same,group_label_multi,1,left out block,0.9905473913978495,0.9865319672847673
+E3 samsung same,group_label_multi,1,transfer,0.450899997616018,0.26814480940223984
+E3 samsung same,group_label_multi,2,left out block,0.9929742585395887,0.9886135979763067
+E3 samsung same,group_label_multi,2,transfer,0.48243861242904473,0.3123155959031859
+E3 samsung same,group_label_multi,3,left out block,0.992327156308307,0.9912512249768615
+E3 samsung same,group_label_multi,3,transfer,0.4636779669068533,0.2929402924339333
+E3 samsung same,group_label_multi,4,left out block,0.9823033002581171,0.9820877606088153
+E3 samsung same,group_label_multi,4,transfer,0.4834627403876998,0.31873349165566056
+E3 samsung same,group_label,0,left out block,0.9627007741014966,0.9279014383865132
+E3 samsung same,group_label,0,transfer,0.6988842758446784,0.4547147590910582
+E3 samsung same,group_label,1,left out block,0.9957589870619861,0.9915372026433572
+E3 samsung same,group_label,1,transfer,0.6858098354429985,0.4005065861304828
+E3 samsung same,group_label,2,left out block,0.9970293774366633,0.9940607643326849
+E3 samsung same,group_label,2,transfer,0.6783196688762332,0.39513311820380537
+E3 samsung same,group_label,3,left out block,0.998103493633204,0.9962088818677903
+E3 samsung same,group_label,3,transfer,0.6841485589685701,0.4034987701087449
+E3 samsung same,group_label,4,left out block,0.9985353919129933,0.9970714878812874
+E3 samsung same,group_label,4,transfer,0.681680820418956,0.400445432594866
+E4 samsung diff,group_label_multi,0,left out block,0.9945506291742062,0.9947432914584627
+E4 samsung diff,group_label_multi,0,transfer,0.6518538128039849,0.5836015864838427
+E4 samsung diff,group_label_multi,1,left out block,0.9905489819520272,0.9856924348047388
+E4 samsung diff,group_label_multi,1,transfer,0.5788742325652121,0.38753797576814253
+E4 samsung diff,group_label_multi,2,left out block,0.9930068462886061,0.9916727403958037
+E4 samsung diff,group_label_multi,2,transfer,0.5962182989430167,0.4569510681764745
+E4 samsung diff,group_label_multi,3,left out block,0.9940240103094494,0.9940034367719783
+E4 samsung diff,group_label_multi,3,transfer,0.5987983973089627,0.45777678695191876
+E4 samsung diff,group_label_multi,4,left out block,0.9930225199351183,0.9917059840625303
+E4 samsung diff,group_label_multi,4,transfer,0.633875419425579,0.5198856122860308
+E4 samsung diff,group_label,0,left out block,0.998727839847257,0.9974580277377625
+E4 samsung diff,group_label,0,transfer,0.7250624450841259,0.5421811547832628
+E4 samsung diff,group_label,1,left out block,0.9974610630124682,0.9949251816657995
+E4 samsung diff,group_label,1,transfer,0.7631802157739982,0.5968926328194675
+E4 samsung diff,group_label,2,left out block,0.9991991295461129,0.9983982985428508
+E4 samsung diff,group_label,2,transfer,0.7696323698301946,0.6082720365350838
+E4 samsung diff,group_label,3,left out block,0.9981023194759572,0.9962058227139038
+E4 samsung diff,group_label,3,transfer,0.6961330295404974,0.5039663121313913
+E4 samsung diff,group_label,4,left out block,0.9984263957293094,0.9968529154740894
+E4 samsung diff,group_label,4,transfer,0.7686002461117456,0.6047661852446627
+E5 mixed same,group_label_multi,0,left out block,0.922138036720733,0.8846014106039016
+E5 mixed same,group_label_multi,0,transfer,0.3724333082342656,0.08926781039897498
+E5 mixed same,group_label_multi,1,left out block,0.9311333423009808,0.8985003981555457
+E5 mixed same,group_label_multi,1,transfer,0.4878038844661235,0.17871835447307133
+E5 mixed same,group_label_multi,2,left out block,0.9190584601744494,0.8783962445889655
+E5 mixed same,group_label_multi,2,transfer,0.4557331441892232,0.17659167032890438
+E5 mixed same,group_label,0,left out block,0.9323709900634698,0.8657431911428778
+E5 mixed same,group_label,0,transfer,0.6111933840978538,0.346184623334116
+E5 mixed same,group_label,1,left out block,0.9117046636704729,0.8237281840008611
+E5 mixed same,group_label,1,transfer,0.621844599774058,0.361720695459366
+E5 mixed same,group_label,2,left out block,0.9134255323838736,0.8279323444481917
+E5 mixed same,group_label,2,transfer,0.6117640750510328,0.3377059627265954
+E6 mixed diff,group_label_multi,0,left out block,0.8328206287705685,0.7660639890295429
+E6 mixed diff,group_label_multi,0,transfer,0.48849772351444254,0.3368136465576507
+E6 mixed diff,group_label_multi,1,left out block,0.9330835549979749,0.9005812497758504
+E6 mixed diff,group_label_multi,1,transfer,0.5342410776624993,0.33818061806910804
+E6 mixed diff,group_label_multi,2,left out block,0.9356465305800666,0.9048985573282534
+E6 mixed diff,group_label_multi,2,transfer,0.540728418428723,0.3589398468753777
+E6 mixed diff,group_label,0,left out block,0.8957567110153792,0.8099502656343035
+E6 mixed diff,group_label,0,transfer,0.5633518318094787,0.2972954747571172
+E6 mixed diff,group_label,1,left out block,0.9381249771017359,0.876467459670844
+E6 mixed diff,group_label,1,transfer,0.6347021095973993,0.3799416612831067
+E6 mixed diff,group_label,2,left out block,0.9336635953809453,0.8696435125793587
+E6 mixed diff,group_label,2,transfer,0.6785212477683019,0.44203266795573065

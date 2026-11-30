@@ -324,7 +324,7 @@ write("02_feature_family_ablation.ipynb", [
 For every experiment the random forest of the modelling notebooks (same hyperparameters, same
 grouped split with seed 1) is retrained
 
-* with the full set of 42 features,
+* with the full set of 41 features,
 * with one of the eight feature families removed (`drop`),
 * optionally with only one family (`only`, set `RUN_ONLY = True`).
 

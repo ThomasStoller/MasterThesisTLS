@@ -1,577 +1,577 @@
 exp,label,model,split,family,Importance,share,n_features,share_per_feature
-E1 apple same,binary,multi_layer_perceptron,grouped,Burst microstructure,0.1342478840806928,0.2361056060109951,4,0.05902640150274877
-E1 apple same,binary,multi_layer_perceptron,grouped,Channel and PHY,0.0033364771015273772,0.005867958019542623,5,0.0011735916039085246
-E1 apple same,binary,multi_layer_perceptron,grouped,Joint activity,0.0004372695760813203,0.0007690385510195094,7,0.0001098626501456442
-E1 apple same,binary,multi_layer_perceptron,grouped,PDU role,0.11120732947098949,0.195583521464146,6,0.03259725357735767
-E1 apple same,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0032225665396910337,0.005667620245747566,3,0.0018892067485825222
-E1 apple same,binary,multi_layer_perceptron,grouped,Payload shape,0.0116360251338142,0.020464611301635304,3,0.006821537100545102
-E1 apple same,binary,multi_layer_perceptron,grouped,Shape and session span,0.27021789988118994,0.4752399744946319,9,0.05280444161051465
-E1 apple same,binary,multi_layer_perceptron,grouped,Timing,0.0342870791127223,0.06030166991228197,5,0.012060333982456393
-E1 apple same,binary,multi_layer_perceptron,packet,Burst microstructure,0.1336790838802748,0.18962222350000535,4,0.04740555587500134
-E1 apple same,binary,multi_layer_perceptron,packet,Channel and PHY,0.0020291980375673323,0.002878393781857311,5,0.0005756787563714622
-E1 apple same,binary,multi_layer_perceptron,packet,Joint activity,0.0002694469779613478,0.00038220739994109746,7,5.4601057134442496e-05
-E1 apple same,binary,multi_layer_perceptron,packet,PDU role,0.1420581695489145,0.2015078589282635,6,0.03358464315471058
-E1 apple same,binary,multi_layer_perceptron,packet,Payload dynamics,0.005908757622905336,0.008381503867735906,3,0.002793834622578635
-E1 apple same,binary,multi_layer_perceptron,packet,Payload shape,0.0395180952721592,0.05605595786924443,3,0.018685319289748144
-E1 apple same,binary,multi_layer_perceptron,packet,Shape and session span,0.3426602523978987,0.48605957700126196,9,0.054006619666806886
-E1 apple same,binary,multi_layer_perceptron,packet,Timing,0.0388528235301128,0.055112277651690404,5,0.011022455530338081
-E1 apple same,binary,random_forest,grouped,Burst microstructure,0.2028256213985545,0.20282562139855476,4,0.05070640534963869
-E1 apple same,binary,random_forest,grouped,Channel and PHY,0.0011234384640094455,0.0011234384640094468,5,0.00022468769280188937
-E1 apple same,binary,random_forest,grouped,Joint activity,0.0007561017974889862,0.0007561017974889872,7,0.00010801454249842674
-E1 apple same,binary,random_forest,grouped,PDU role,0.0588621408407068,0.05886214084070687,6,0.009810356806784479
-E1 apple same,binary,random_forest,grouped,Payload dynamics,0.005595455718317805,0.0055954557183178115,3,0.0018651519061059372
-E1 apple same,binary,random_forest,grouped,Payload shape,0.0119980582359871,0.011998058235987114,3,0.003999352745329038
-E1 apple same,binary,random_forest,grouped,Shape and session span,0.1375242005890971,0.13752420058909726,9,0.015280466732121918
-E1 apple same,binary,random_forest,grouped,Timing,0.5813149829558371,0.5813149829558377,5,0.11626299659116754
-E1 apple same,binary,random_forest,packet,Burst microstructure,0.17955637771694688,0.1795563777169471,4,0.044889094429236776
-E1 apple same,binary,random_forest,packet,Channel and PHY,0.0024468140274445473,0.0024468140274445504,5,0.0004893628054889101
-E1 apple same,binary,random_forest,packet,Joint activity,0.0005526084640210323,0.000552608464021033,7,7.8944066288719e-05
-E1 apple same,binary,random_forest,packet,PDU role,0.06665326725787958,0.06665326725787966,6,0.011108877876313277
-E1 apple same,binary,random_forest,packet,Payload dynamics,0.0043266319657053525,0.004326631965705358,3,0.0014422106552351192
-E1 apple same,binary,random_forest,packet,Payload shape,0.0123780535412332,0.012378053541233216,3,0.004126017847077739
-E1 apple same,binary,random_forest,packet,Shape and session span,0.1455198285883969,0.14551982858839707,9,0.01616886984315523
-E1 apple same,binary,random_forest,packet,Timing,0.5885664184383712,0.5885664184383719,5,0.11771328368767438
-E1 apple same,binary,stochastic_gradient_descent,grouped,Burst microstructure,-0.002535428634420522,-0.0037504348330240243,4,-0.0009376087082560061
-E1 apple same,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.0023847727300564314,0.0035275829081632174,5,0.0007055165816326435
-E1 apple same,binary,stochastic_gradient_descent,grouped,Joint activity,0.000647942873240742,0.0009584444573282759,7,0.00013692063676118226
-E1 apple same,binary,stochastic_gradient_descent,grouped,PDU role,0.4484070894014181,0.663288859577922,6,0.11054814326298701
-E1 apple same,binary,stochastic_gradient_descent,grouped,Payload dynamics,-0.0013240571757529799,-0.001958560412801495,3,-0.0006528534709338316
-E1 apple same,binary,stochastic_gradient_descent,grouped,Payload shape,0.1277255857820021,0.18893313717532476,3,0.06297771239177492
-E1 apple same,binary,stochastic_gradient_descent,grouped,Shape and session span,0.09687052166137951,0.1432919758812618,9,0.015921330653473533
-E1 apple same,binary,stochastic_gradient_descent,grouped,Timing,-0.00019107578114467834,-0.00028264146567708905,5,-5.6528293135417806e-05
-E1 apple same,binary,stochastic_gradient_descent,packet,Burst microstructure,0.0012244338334792,0.0016747113691211405,4,0.0004186778422802851
-E1 apple same,binary,stochastic_gradient_descent,packet,Channel and PHY,9.537946122517571e-05,0.00013045463440076053,5,2.6090926880152107e-05
-E1 apple same,binary,stochastic_gradient_descent,packet,Joint activity,0.00047093608979955975,0.0006441197573541034,7,9.201710819344335e-05
-E1 apple same,binary,stochastic_gradient_descent,packet,PDU role,0.4841914504235439,0.6622496901702437,6,0.11037494836170729
-E1 apple same,binary,stochastic_gradient_descent,packet,Payload dynamics,-0.001406847053072731,-0.0019242058574131182,3,-0.0006414019524710394
-E1 apple same,binary,stochastic_gradient_descent,packet,Payload shape,0.1363687846868274,0.1865175135346685,3,0.06217250451155617
-E1 apple same,binary,stochastic_gradient_descent,packet,Shape and session span,0.10878027552741848,0.1487835105342118,9,0.016531501170467977
-E1 apple same,binary,stochastic_gradient_descent,packet,Timing,-0.00014187694857264847,-0.00019405126867140431,5,-3.881025373428086e-05
-E1 apple same,multi,multi_layer_perceptron,grouped,Burst microstructure,0.1412760432615164,0.1807604847569241,4,0.045190121189231026
-E1 apple same,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0032911578457430397,0.004210984919126198,5,0.0008421969838252396
-E1 apple same,multi,multi_layer_perceptron,grouped,Joint activity,0.0033021814485015,0.0042250894462093815,7,0.0006035842066013402
-E1 apple same,multi,multi_layer_perceptron,grouped,PDU role,0.1258319757970677,0.16100004231358142,6,0.026833340385596902
-E1 apple same,multi,multi_layer_perceptron,grouped,Payload dynamics,0.014814497262472,0.018954917229933612,3,0.006318305743311204
-E1 apple same,multi,multi_layer_perceptron,grouped,Payload shape,0.0450277427336084,0.057612291625201886,3,0.01920409720840063
-E1 apple same,multi,multi_layer_perceptron,grouped,Shape and session span,0.4183677718849131,0.5352950118556385,9,0.05947722353951539
-E1 apple same,multi,multi_layer_perceptron,grouped,Timing,0.029653491419962298,0.03794117785338477,5,0.007588235570676954
-E1 apple same,multi,multi_layer_perceptron,packet,Burst microstructure,0.1373428474345905,0.15505183334724185,4,0.03876295833681046
-E1 apple same,multi,multi_layer_perceptron,packet,Channel and PHY,0.0093948769306888,0.010606252304975377,5,0.0021212504609950753
-E1 apple same,multi,multi_layer_perceptron,packet,Joint activity,0.0067421356653609,0.007611466597034811,7,0.001087352371004973
-E1 apple same,multi,multi_layer_perceptron,packet,PDU role,0.1406334388468622,0.1587667135961926,6,0.026461118932698768
-E1 apple same,multi,multi_layer_perceptron,packet,Payload dynamics,0.0117614798123408,0.013278004947789676,3,0.004426001649263225
-E1 apple same,multi,multi_layer_perceptron,packet,Payload shape,0.1063266388873985,0.12003639505867096,3,0.040012131686223654
-E1 apple same,multi,multi_layer_perceptron,packet,Shape and session span,0.4441463836281152,0.5014146156310321,9,0.05571273507011468
-E1 apple same,multi,multi_layer_perceptron,packet,Timing,0.029438870707178898,0.0332347185170627,5,0.006646943703412541
-E1 apple same,multi,random_forest,grouped,Burst microstructure,0.1165699569390368,0.11656995693903695,4,0.029142489234759237
-E1 apple same,multi,random_forest,grouped,Channel and PHY,0.0012762964665238078,0.0012762964665238095,5,0.0002552592933047619
-E1 apple same,multi,random_forest,grouped,Joint activity,0.0022876013236768,0.002287601323676803,7,0.00032680018909668615
-E1 apple same,multi,random_forest,grouped,PDU role,0.0504726122475175,0.05047261224751757,6,0.008412102041252928
-E1 apple same,multi,random_forest,grouped,Payload dynamics,0.0041189194130374,0.004118919413037405,3,0.001372973137679135
-E1 apple same,multi,random_forest,grouped,Payload shape,0.0119633333327974,0.011963333332797416,3,0.003987777777599138
-E1 apple same,multi,random_forest,grouped,Shape and session span,0.1761319556912198,0.17613195569122003,9,0.01957021729902445
-E1 apple same,multi,random_forest,grouped,Timing,0.6371793245861892,0.6371793245861901,5,0.12743586491723802
-E1 apple same,multi,random_forest,packet,Burst microstructure,0.1220265558557397,0.12202655585573992,4,0.03050663896393498
-E1 apple same,multi,random_forest,packet,Channel and PHY,0.0008315722933549644,0.0008315722933549659,5,0.00016631445867099317
-E1 apple same,multi,random_forest,packet,Joint activity,0.0020525115219622,0.0020525115219622034,7,0.0002932159317088862
-E1 apple same,multi,random_forest,packet,PDU role,0.0518543792475406,0.05185437924754069,6,0.00864239654125678
-E1 apple same,multi,random_forest,packet,Payload dynamics,0.0036095965880811,0.0036095965880811065,3,0.0012031988626937022
-E1 apple same,multi,random_forest,packet,Payload shape,0.0133505632932059,0.013350563293205924,3,0.004450187764401974
-E1 apple same,multi,random_forest,packet,Shape and session span,0.1730460475506238,0.1730460475506241,9,0.019227338616736013
-E1 apple same,multi,random_forest,packet,Timing,0.63322877364949,0.6332287736494912,5,0.12664575472989822
-E1 apple same,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.033552172262165496,0.04124221994043923,4,0.010310554985109808
-E1 apple same,multi,stochastic_gradient_descent,grouped,Channel and PHY,-0.005700427470818,-0.007006946723717857,5,-0.0014013893447435714
-E1 apple same,multi,stochastic_gradient_descent,grouped,Joint activity,0.00087086461790935,0.0010704639279247043,7,0.00015292341827495776
-E1 apple same,multi,stochastic_gradient_descent,grouped,PDU role,0.3283465820707221,0.40360254020638486,6,0.06726709003439747
-E1 apple same,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.0100767977658829,0.012386366715948859,3,0.004128788905316286
-E1 apple same,multi,stochastic_gradient_descent,grouped,Payload shape,0.1643178227159704,0.20197892797027409,3,0.06732630932342469
-E1 apple same,multi,stochastic_gradient_descent,grouped,Shape and session span,0.2763751944441035,0.3397194812390283,9,0.0377466090265587
-E1 apple same,multi,stochastic_gradient_descent,grouped,Timing,-0.0022549391864583115,-0.002771763841505341,5,-0.0005543527683010682
-E1 apple same,multi,stochastic_gradient_descent,packet,Burst microstructure,0.0590458477147673,0.05550387770654924,4,0.01387596942663731
-E1 apple same,multi,stochastic_gradient_descent,packet,Channel and PHY,-0.0010157912620492,-0.0009548572197069068,5,-0.00019097144394138136
-E1 apple same,multi,stochastic_gradient_descent,packet,Joint activity,-0.0012160881306222803,-0.001143138925001225,7,-0.0001633055607144607
-E1 apple same,multi,stochastic_gradient_descent,packet,PDU role,0.3534190556241089,0.33221858609405136,6,0.05536976434900856
-E1 apple same,multi,stochastic_gradient_descent,packet,Payload dynamics,0.011263122127438687,0.010587483749495514,3,0.0035291612498318382
-E1 apple same,multi,stochastic_gradient_descent,packet,Payload shape,0.2003433660604108,0.18832541354731727,3,0.06277513784910575
-E1 apple same,multi,stochastic_gradient_descent,packet,Shape and session span,0.43709188022724077,0.41087214775630987,9,0.04565246086181221
-E1 apple same,multi,stochastic_gradient_descent,packet,Timing,0.0026515490220621143,0.0024924911462766326,5,0.0004984982292553265
-E2 apple diff,binary,multi_layer_perceptron,grouped,Burst microstructure,0.0855474067893371,0.10269755044200017,4,0.025674387610500043
-E2 apple diff,binary,multi_layer_perceptron,grouped,Channel and PHY,0.0008010188397521207,0.0009616033470542248,5,0.00019232066941084495
-E2 apple diff,binary,multi_layer_perceptron,grouped,Joint activity,0.000449694787229092,0.000539847493082871,7,7.712107044041013e-05
-E2 apple diff,binary,multi_layer_perceptron,grouped,PDU role,0.04769926661104,0.05726179229367677,6,0.009543632048946128
-E2 apple diff,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0026560098370733178,0.003188474256022499,3,0.0010628247520074996
-E2 apple diff,binary,multi_layer_perceptron,grouped,Payload shape,0.1580238022045582,0.18970367433700006,3,0.06323455811233335
-E2 apple diff,binary,multi_layer_perceptron,grouped,Shape and session span,0.4859356198673747,0.5833537181996097,9,0.06481707979995663
-E2 apple diff,binary,multi_layer_perceptron,grouped,Timing,0.051890562557638596,0.06229333963155365,5,0.012458667926310731
-E2 apple diff,binary,multi_layer_perceptron,packet,Burst microstructure,0.1166293204135482,0.15402773746980733,4,0.03850693436745183
-E2 apple diff,binary,multi_layer_perceptron,packet,Channel and PHY,0.0008288272699742,0.001094599442873658,5,0.0002189198885747316
-E2 apple diff,binary,multi_layer_perceptron,packet,Joint activity,0.0005606263788551381,0.0007403971179353361,7,0.00010577101684790517
-E2 apple diff,binary,multi_layer_perceptron,packet,PDU role,0.06154085737768699,0.08127457992746825,6,0.013545763321244709
-E2 apple diff,binary,multi_layer_perceptron,packet,Payload dynamics,0.0038966993987107463,0.005146217004910653,3,0.001715405668303551
-E2 apple diff,binary,multi_layer_perceptron,packet,Payload shape,0.0786589955444043,0.10388182896369547,3,0.034627276321231824
-E2 apple diff,binary,multi_layer_perceptron,packet,Shape and session span,0.4437651944456452,0.5860631668430072,9,0.06511812964922302
-E2 apple diff,binary,multi_layer_perceptron,packet,Timing,0.0513163472768954,0.0677714732303021,5,0.013554294646060418
-E2 apple diff,binary,random_forest,grouped,Burst microstructure,0.3277314320081953,0.3277314320081958,4,0.08193285800204896
-E2 apple diff,binary,random_forest,grouped,Channel and PHY,0.0017068083669298001,0.0017068083669298027,5,0.00034136167338596053
-E2 apple diff,binary,random_forest,grouped,Joint activity,0.003660148827743117,0.0036601488277431225,7,0.0005228784039633032
-E2 apple diff,binary,random_forest,grouped,PDU role,0.0364709938214023,0.036470993821402356,6,0.006078498970233726
-E2 apple diff,binary,random_forest,grouped,Payload dynamics,0.0028039324599794064,0.0028039324599794108,3,0.0009346441533264702
-E2 apple diff,binary,random_forest,grouped,Payload shape,0.0146674560099937,0.014667456009993722,3,0.004889152003331241
-E2 apple diff,binary,random_forest,grouped,Shape and session span,0.1423807188747175,0.14238071887471773,9,0.015820079874968637
-E2 apple diff,binary,random_forest,grouped,Timing,0.4705785096310373,0.47057850963103803,5,0.0941157019262076
-E2 apple diff,binary,random_forest,packet,Burst microstructure,0.305088533896787,0.30508853389678753,4,0.07627213347419688
-E2 apple diff,binary,random_forest,packet,Channel and PHY,0.0008226780294168,0.0008226780294168014,5,0.0001645356058833603
-E2 apple diff,binary,random_forest,packet,Joint activity,0.0025557526698978036,0.002555752669897808,7,0.00036510752427111544
-E2 apple diff,binary,random_forest,packet,PDU role,0.0378440507299996,0.03784405072999967,6,0.006307341788333278
-E2 apple diff,binary,random_forest,packet,Payload dynamics,0.0010419179057401893,0.0010419179057401912,3,0.00034730596858006377
-E2 apple diff,binary,random_forest,packet,Payload shape,0.0197241465687287,0.019724146568728736,3,0.0065747155229095786
-E2 apple diff,binary,random_forest,packet,Shape and session span,0.1390534670183833,0.13905346701838356,9,0.01545038522426484
-E2 apple diff,binary,random_forest,packet,Timing,0.4938694531810448,0.4938694531810457,5,0.09877389063620914
-E2 apple diff,binary,stochastic_gradient_descent,grouped,Burst microstructure,-0.0025418295200036,-0.007178932536887175,4,-0.0017947331342217938
-E2 apple diff,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.0005164463572085401,0.0014586082694153283,5,0.00029172165388306563
-E2 apple diff,binary,stochastic_gradient_descent,grouped,Joint activity,0.0003372710904217806,0.0009525605024749686,7,0.00013608007178213838
-E2 apple diff,binary,stochastic_gradient_descent,grouped,PDU role,0.18623863686267608,0.5259969637133993,6,0.08766616061889988
-E2 apple diff,binary,stochastic_gradient_descent,grouped,Payload dynamics,6.675156997930002e-05,0.00018852759944814056,3,6.284253314938019e-05
-E2 apple diff,binary,stochastic_gradient_descent,grouped,Payload shape,0.1663940977559175,0.46994969289846383,3,0.15664989763282128
-E2 apple diff,binary,stochastic_gradient_descent,grouped,Shape and session span,-0.0592508014579946,-0.16734305077345907,9,-0.01859367230816212
-E2 apple diff,binary,stochastic_gradient_descent,grouped,Timing,0.0005146897369459852,0.0014536470167984363,5,0.00029072940335968727
-E2 apple diff,binary,stochastic_gradient_descent,packet,Burst microstructure,0.000832287926634109,0.0024601315479905544,4,0.0006150328869976386
-E2 apple diff,binary,stochastic_gradient_descent,packet,Channel and PHY,0.0005658173638447708,0.0016724802831452295,5,0.0003344960566290459
-E2 apple diff,binary,stochastic_gradient_descent,packet,Joint activity,-0.00019725742959719966,-0.0005830665207293527,7,-8.329521724705038e-05
-E2 apple diff,binary,stochastic_gradient_descent,packet,PDU role,0.2037288575507204,0.602195194304361,6,0.10036586571739349
-E2 apple diff,binary,stochastic_gradient_descent,packet,Payload dynamics,5.8831163213206466e-05,0.0001738970324982474,3,5.79656774994158e-05
-E2 apple diff,binary,stochastic_gradient_descent,packet,Payload shape,0.1331245403815374,0.3934982968320051,3,0.1311660989440017
-E2 apple diff,binary,stochastic_gradient_descent,packet,Shape and session span,-0.0590682181944023,-0.1745977352468823,9,-0.0193997483607647
-E2 apple diff,binary,stochastic_gradient_descent,packet,Timing,-0.00027858286109771325,-0.0008234535950648834,5,-0.00016469071901297668
-E2 apple diff,multi,multi_layer_perceptron,grouped,Burst microstructure,0.1445909270563436,0.12411488678994924,4,0.03102872169748731
-E2 apple diff,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0158675508321988,0.013620489993847896,5,0.002724097998769579
-E2 apple diff,multi,multi_layer_perceptron,grouped,Joint activity,0.0102744719160335,0.008819467062328815,7,0.0012599238660469735
-E2 apple diff,multi,multi_layer_perceptron,grouped,PDU role,0.1261973562865047,0.10832609561032094,6,0.018054349268386824
-E2 apple diff,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0119854200518203,0.010288121690249584,3,0.0034293738967498613
-E2 apple diff,multi,multi_layer_perceptron,grouped,Payload shape,0.1392051293311669,0.11949179121581692,3,0.03983059707193897
-E2 apple diff,multi,multi_layer_perceptron,grouped,Shape and session span,0.6820060603399057,0.5854247337121073,9,0.06504719263467859
-E2 apple diff,multi,multi_layer_perceptron,grouped,Timing,0.034849589390013695,0.029914413925379153,5,0.005982882785075831
-E2 apple diff,multi,multi_layer_perceptron,packet,Burst microstructure,0.1738495479517236,0.12875165789928938,4,0.032187914474822346
-E2 apple diff,multi,multi_layer_perceptron,packet,Channel and PHY,0.0061859237790368995,0.004581248278027184,5,0.0009162496556054369
-E2 apple diff,multi,multi_layer_perceptron,packet,Joint activity,0.010475407708612501,0.007758007573476027,7,0.001108286796210861
-E2 apple diff,multi,multi_layer_perceptron,packet,PDU role,0.0888713933468875,0.0658174805056673,6,0.010969580084277883
-E2 apple diff,multi,multi_layer_perceptron,packet,Payload dynamics,0.0135848077172643,0.01006080565896288,3,0.00335360188632096
-E2 apple diff,multi,multi_layer_perceptron,packet,Payload shape,0.142229528052948,0.1053341107572836,3,0.035111370252427866
-E2 apple diff,multi,multi_layer_perceptron,packet,Shape and session span,0.8672388285677204,0.6422705050906322,9,0.07136338945451469
-E2 apple diff,multi,multi_layer_perceptron,packet,Timing,0.047834926677336895,0.035426184236661454,5,0.007085236847332291
-E2 apple diff,multi,random_forest,grouped,Burst microstructure,0.201602697987486,0.2016026979874863,4,0.05040067449687158
-E2 apple diff,multi,random_forest,grouped,Channel and PHY,0.0012997444022252,0.001299744402225202,5,0.0002599488804450404
-E2 apple diff,multi,random_forest,grouped,Joint activity,0.0034346284272184988,0.003434628427218504,7,0.0004906612038883577
-E2 apple diff,multi,random_forest,grouped,PDU role,0.0230360795438121,0.023036079543812135,6,0.0038393465906353557
-E2 apple diff,multi,random_forest,grouped,Payload dynamics,0.003974276874377604,0.00397427687437761,3,0.00132475895812587
-E2 apple diff,multi,random_forest,grouped,Payload shape,0.0208162970440187,0.02081629704401873,3,0.006938765681339577
-E2 apple diff,multi,random_forest,grouped,Shape and session span,0.18263979746393139,0.18263979746393166,9,0.020293310829325742
-E2 apple diff,multi,random_forest,grouped,Timing,0.563196478256929,0.5631964782569299,5,0.11263929565138597
-E2 apple diff,multi,random_forest,packet,Burst microstructure,0.201840996955052,0.20184099695505237,4,0.05046024923876309
-E2 apple diff,multi,random_forest,packet,Channel and PHY,0.0008948760869637001,0.0008948760869637017,5,0.00017897521739274034
-E2 apple diff,multi,random_forest,packet,Joint activity,0.00237102340663274,0.0023710234066327443,7,0.0003387176295189635
-E2 apple diff,multi,random_forest,packet,PDU role,0.0295865727868902,0.029586572786890253,6,0.004931095464481709
-E2 apple diff,multi,random_forest,packet,Payload dynamics,0.0025317525679375,0.0025317525679375043,3,0.0008439175226458347
-E2 apple diff,multi,random_forest,packet,Payload shape,0.027342821126576898,0.027342821126576947,3,0.009114273708858983
-E2 apple diff,multi,random_forest,packet,Shape and session span,0.1788593749209387,0.178859374920939,9,0.019873263880104335
-E2 apple diff,multi,random_forest,packet,Timing,0.5565725821490065,0.5565725821490075,5,0.1113145164298015
-E2 apple diff,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0840156339203373,0.11094821426914485,4,0.027737053567286212
-E2 apple diff,multi,stochastic_gradient_descent,grouped,Channel and PHY,-4.567212682779999e-05,-6.0313071234134995e-05,5,-1.2062614246826999e-05
-E2 apple diff,multi,stochastic_gradient_descent,grouped,Joint activity,0.0029036932941021,0.0038345194904008816,7,0.0005477884986286974
-E2 apple diff,multi,stochastic_gradient_descent,grouped,PDU role,0.1598015019103245,0.2110284770485567,6,0.035171412841426115
-E2 apple diff,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.0016564929076456,0.0021875086990005414,3,0.0007291695663335138
-E2 apple diff,multi,stochastic_gradient_descent,grouped,Payload shape,0.1712792587062492,0.2261856157964574,3,0.0753952052654858
-E2 apple diff,multi,stochastic_gradient_descent,grouped,Shape and session span,0.3329041324491677,0.4396219762273711,9,0.04884688624748568
-E2 apple diff,multi,stochastic_gradient_descent,grouped,Timing,0.004690176101181301,0.006193688469068642,5,0.0012387376938137284
-E2 apple diff,multi,stochastic_gradient_descent,packet,Burst microstructure,0.13961846260327898,0.14902226589048817,4,0.03725556647262204
-E2 apple diff,multi,stochastic_gradient_descent,packet,Channel and PHY,0.0085045637409697,0.0090773765550662,5,0.0018154753110132399
-E2 apple diff,multi,stochastic_gradient_descent,packet,Joint activity,0.002486481809923,0.0026539552613688883,7,0.00037913646590984117
-E2 apple diff,multi,stochastic_gradient_descent,packet,PDU role,0.1584288618765409,0.16909961289560016,6,0.02818326881593336
-E2 apple diff,multi,stochastic_gradient_descent,packet,Payload dynamics,0.00016092053467130002,0.0001717591087732175,3,5.7253036257739164e-05
-E2 apple diff,multi,stochastic_gradient_descent,packet,Payload shape,0.17038196997880312,0.18185780562040127,3,0.060619268540133754
-E2 apple diff,multi,stochastic_gradient_descent,packet,Shape and session span,0.4552147770039359,0.4858751218935614,9,0.05398612465484016
-E2 apple diff,multi,stochastic_gradient_descent,packet,Timing,0.002100618592377876,0.002242102774740674,5,0.0004484205549481348
-E3 samsung same,binary,multi_layer_perceptron,grouped,Burst microstructure,0.2341201583688362,0.22347764919139393,4,0.05586941229784848
-E3 samsung same,binary,multi_layer_perceptron,grouped,Channel and PHY,0.00019928964313867923,0.0001902304409287985,5,3.80460881857597e-05
-E3 samsung same,binary,multi_layer_perceptron,grouped,Joint activity,0.005376391706007726,0.0051319945619456185,7,0.0007331420802779455
-E3 samsung same,binary,multi_layer_perceptron,grouped,PDU role,0.20433831409819198,0.19504961209899427,6,0.03250826868316571
-E3 samsung same,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0034215817397541,0.00326604530359069,3,0.0010886817678635633
-E3 samsung same,binary,multi_layer_perceptron,grouped,Payload shape,0.0995314479056872,0.09500700048022624,3,0.031669000160075414
-E3 samsung same,binary,multi_layer_perceptron,grouped,Shape and session span,0.4664564529986444,0.4452525245693185,9,0.04947250272992428
-E3 samsung same,binary,multi_layer_perceptron,grouped,Timing,0.0341786166641569,0.032624943353601894,5,0.006524988670720379
-E3 samsung same,binary,multi_layer_perceptron,packet,Burst microstructure,0.2243120179364431,0.20909140057823883,4,0.05227285014455971
-E3 samsung same,binary,multi_layer_perceptron,packet,Channel and PHY,0.0005323799548124505,0.000496255490078357,5,9.925109801567141e-05
-E3 samsung same,binary,multi_layer_perceptron,packet,Joint activity,0.003432335806230489,0.0031994358018878765,7,0.0004570622574125538
-E3 samsung same,binary,multi_layer_perceptron,packet,PDU role,0.2180169495927073,0.2032234820028712,6,0.033870580333811864
-E3 samsung same,binary,multi_layer_perceptron,packet,Payload dynamics,0.0043577247032953,0.004062032743179078,3,0.001354010914393026
-E3 samsung same,binary,multi_layer_perceptron,packet,Payload shape,0.0802993446965432,0.0748506593742662,3,0.024950219791422066
-E3 samsung same,binary,multi_layer_perceptron,packet,Shape and session span,0.509183770635133,0.47463327526202764,9,0.05273703058466974
-E3 samsung same,binary,multi_layer_perceptron,packet,Timing,0.0326595624962124,0.030443458747450906,5,0.006088691749490181
-E3 samsung same,binary,random_forest,grouped,Burst microstructure,0.1187279192984674,0.11872791929846759,4,0.029681979824616896
-E3 samsung same,binary,random_forest,grouped,Channel and PHY,0.0001044061186153939,0.00010440611861539407,5,2.0881223723078812e-05
-E3 samsung same,binary,random_forest,grouped,Joint activity,0.0018278446805867269,0.0018278446805867297,7,0.0002611206686552471
-E3 samsung same,binary,random_forest,grouped,PDU role,0.043915946044022804,0.04391594604402287,6,0.007319324340670479
-E3 samsung same,binary,random_forest,grouped,Payload dynamics,0.0108868844556769,0.010886884455676918,3,0.003628961485225639
-E3 samsung same,binary,random_forest,grouped,Payload shape,0.1114558255833811,0.11145582558338127,3,0.03715194186112709
-E3 samsung same,binary,random_forest,grouped,Shape and session span,0.33923955008379947,0.33923955008379997,9,0.03769328334264444
-E3 samsung same,binary,random_forest,grouped,Timing,0.3738416237354487,0.37384162373544927,5,0.07476832474708986
-E3 samsung same,binary,random_forest,packet,Burst microstructure,0.1240821841660016,0.1240821841660018,4,0.03102054604150045
-E3 samsung same,binary,random_forest,packet,Channel and PHY,0.0001576501905043511,0.00015765019050435134,5,3.153003810087027e-05
-E3 samsung same,binary,random_forest,packet,Joint activity,0.001673387344124371,0.0016733873441243737,7,0.00023905533487491052
-E3 samsung same,binary,random_forest,packet,PDU role,0.045704136347960896,0.045704136347960965,6,0.007617356057993494
-E3 samsung same,binary,random_forest,packet,Payload dynamics,0.010494558213434277,0.010494558213434292,3,0.003498186071144764
-E3 samsung same,binary,random_forest,packet,Payload shape,0.0929489625140927,0.09294896251409283,3,0.03098298750469761
-E3 samsung same,binary,random_forest,packet,Shape and session span,0.3456453873737249,0.34564538737372547,9,0.038405043041525054
-E3 samsung same,binary,random_forest,packet,Timing,0.3792937338501553,0.3792937338501559,5,0.07585874677003118
-E3 samsung same,binary,stochastic_gradient_descent,grouped,Burst microstructure,0.0057262557461846,0.017233106757296817,4,0.004308276689324204
-E3 samsung same,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.0003277207464945252,0.0009862721578029732,5,0.00019725443156059464
-E3 samsung same,binary,stochastic_gradient_descent,grouped,Joint activity,0.0007138997883096719,0.002148473943754514,7,0.0003069248491077877
-E3 samsung same,binary,stochastic_gradient_descent,grouped,PDU role,0.17605867087093996,0.5298467279754784,6,0.08830778799591306
-E3 samsung same,binary,stochastic_gradient_descent,grouped,Payload dynamics,-8.857317472999089e-06,-2.6656004265469122e-05,3,-8.885334755156374e-06
-E3 samsung same,binary,stochastic_gradient_descent,grouped,Payload shape,0.033404487117031596,0.1005304544848727,3,0.03351015149495757
-E3 samsung same,binary,stochastic_gradient_descent,grouped,Shape and session span,0.115376303132833,0.34722377715580516,9,0.03858041968397835
-E3 samsung same,binary,stochastic_gradient_descent,grouped,Timing,0.0006749275914294671,0.002031187524989433,5,0.00040623750499788655
-E3 samsung same,binary,stochastic_gradient_descent,packet,Burst microstructure,-0.002071520702222202,-0.005276364181579398,4,-0.0013190910453948494
-E3 samsung same,binary,stochastic_gradient_descent,packet,Channel and PHY,9.695374786822977e-05,0.0002469506010599041,5,4.9390120211980825e-05
-E3 samsung same,binary,stochastic_gradient_descent,packet,Joint activity,2.683541235628926e-05,6.835239850740812e-05,7,9.76462835820116e-06
-E3 samsung same,binary,stochastic_gradient_descent,packet,PDU role,0.18757347276205627,0.4777678311563461,6,0.07962797185939101
-E3 samsung same,binary,stochastic_gradient_descent,packet,Payload dynamics,-2.2507120040859976e-05,-5.732781810324532e-05,3,-1.9109272701081774e-05
-E3 samsung same,binary,stochastic_gradient_descent,packet,Payload shape,0.20490655216890738,0.5219168658440866,3,0.17397228861469552
-E3 samsung same,binary,stochastic_gradient_descent,packet,Shape and session span,-0.037766947428561196,-0.09619607877724094,9,-0.010688453197471215
-E3 samsung same,binary,stochastic_gradient_descent,packet,Timing,-0.00012638613561405588,-0.00032191774781052126,5,-6.438354956210425e-05
-E3 samsung same,multi,multi_layer_perceptron,grouped,Burst microstructure,0.234945660357304,0.22475150798284074,4,0.056187876995710186
-E3 samsung same,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0021027271680497594,0.0020114910876709016,5,0.00040229821753418033
-E3 samsung same,multi,multi_layer_perceptron,grouped,Joint activity,0.012275356285595,0.01174273588206904,7,0.0016775336974384342
-E3 samsung same,multi,multi_layer_perceptron,grouped,PDU role,0.1708603112461358,0.16344678402906593,6,0.027241130671510988
-E3 samsung same,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0101177137492136,0.009678712171215402,3,0.003226237390405134
-E3 samsung same,multi,multi_layer_perceptron,grouped,Payload shape,0.1113293947794969,0.10649887859795518,3,0.035499626199318395
-E3 samsung same,multi,multi_layer_perceptron,grouped,Shape and session span,0.4744050096987621,0.45382085867114536,9,0.05042453985234949
-E3 samsung same,multi,multi_layer_perceptron,grouped,Timing,0.0293212637620567,0.028049031578037384,5,0.005609806315607477
-E3 samsung same,multi,multi_layer_perceptron,packet,Burst microstructure,0.2318666193440038,0.2110354564779261,4,0.052758864119481524
-E3 samsung same,multi,multi_layer_perceptron,packet,Channel and PHY,0.0035907513049799,0.0032681540917318705,5,0.000653630818346374
-E3 samsung same,multi,multi_layer_perceptron,packet,Joint activity,0.0079631922021482,0.007247769886654304,7,0.001035395698093472
-E3 samsung same,multi,multi_layer_perceptron,packet,PDU role,0.1765657597451498,0.16070288949573683,6,0.026783814915956137
-E3 samsung same,multi,multi_layer_perceptron,packet,Payload dynamics,0.0096486292298235,0.008781785319779451,3,0.0029272617732598173
-E3 samsung same,multi,multi_layer_perceptron,packet,Payload shape,0.0967563777387267,0.08806367385271874,3,0.029354557950906246
-E3 samsung same,multi,multi_layer_perceptron,packet,Shape and session span,0.5429937932288188,0.49421060842187925,9,0.05491228982465325
-E3 samsung same,multi,multi_layer_perceptron,packet,Timing,0.0293241804378497,0.026689662453573522,5,0.005337932490714704
-E3 samsung same,multi,random_forest,grouped,Burst microstructure,0.1297849193714052,0.12978491937140546,4,0.032446229842851365
-E3 samsung same,multi,random_forest,grouped,Channel and PHY,0.00037991695562387577,0.00037991695562387647,5,7.598339112477529e-05
-E3 samsung same,multi,random_forest,grouped,Joint activity,0.0017598186283577341,0.0017598186283577374,7,0.0002514026611939625
-E3 samsung same,multi,random_forest,grouped,PDU role,0.0669905545090091,0.06699055450900923,6,0.011165092418168205
-E3 samsung same,multi,random_forest,grouped,Payload dynamics,0.0020354068321305,0.002035406832130504,3,0.0006784689440435012
-E3 samsung same,multi,random_forest,grouped,Payload shape,0.1211722696474537,0.12117226964745392,3,0.04039075654915131
-E3 samsung same,multi,random_forest,grouped,Shape and session span,0.2219511801671647,0.2219511801671651,9,0.024661242240796123
-E3 samsung same,multi,random_forest,grouped,Timing,0.4559259338888534,0.4559259338888543,5,0.09118518677777085
-E3 samsung same,multi,random_forest,packet,Burst microstructure,0.10690478355961701,0.10690478355961716,4,0.02672619588990429
-E3 samsung same,multi,random_forest,packet,Channel and PHY,7.98812794499484e-05,7.988127944994852e-05,5,1.5976255889989703e-05
-E3 samsung same,multi,random_forest,packet,Joint activity,0.0016335059655011247,0.0016335059655011271,7,0.0002333579950715896
-E3 samsung same,multi,random_forest,packet,PDU role,0.0747828760905684,0.07478287609056851,6,0.012463812681761418
-E3 samsung same,multi,random_forest,packet,Payload dynamics,0.0030551007133615003,0.0030551007133615047,3,0.001018366904453835
-E3 samsung same,multi,random_forest,packet,Payload shape,0.1294523203960523,0.1294523203960525,3,0.04315077346535084
-E3 samsung same,multi,random_forest,packet,Shape and session span,0.2119249808246008,0.2119249808246011,9,0.023547220091622342
-E3 samsung same,multi,random_forest,packet,Timing,0.4721665511708475,0.47216655117084816,5,0.09443331023416963
-E3 samsung same,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0010433919982993152,0.0027193108001419873,4,0.0006798277000354968
-E3 samsung same,multi,stochastic_gradient_descent,grouped,Channel and PHY,5.9344027068020114e-05,0.00015466368727479193,5,3.093273745495839e-05
-E3 samsung same,multi,stochastic_gradient_descent,grouped,Joint activity,-0.0003968078227825037,-0.0010341691328207287,7,-0.0001477384475458184
-E3 samsung same,multi,stochastic_gradient_descent,grouped,PDU role,0.13444256472484753,0.35038712090083507,6,0.05839785348347251
-E3 samsung same,multi,stochastic_gradient_descent,grouped,Payload dynamics,-0.0003392352592093196,-0.0008841222720324506,3,-0.00029470742401081686
-E3 samsung same,multi,stochastic_gradient_descent,grouped,Payload shape,0.2074162319200007,0.5405726711572992,3,0.1801908903857664
-E3 samsung same,multi,stochastic_gradient_descent,grouped,Shape and session span,0.0404983126810218,0.10554757870535039,9,0.011727508745038933
-E3 samsung same,multi,stochastic_gradient_descent,grouped,Timing,0.0002373761082718199,0.0006186547490984887,5,0.00012373094981969773
-E3 samsung same,multi,stochastic_gradient_descent,packet,Burst microstructure,-0.0009591495771259002,-0.0029266643422402954,4,-0.0007316660855600738
-E3 samsung same,multi,stochastic_gradient_descent,packet,Channel and PHY,-6.319306780704359e-05,-0.00019282174818012907,5,-3.856434963602581e-05
-E3 samsung same,multi,stochastic_gradient_descent,packet,Joint activity,8.396887092161353e-05,0.00025621519963638247,7,3.6602171376626065e-05
-E3 samsung same,multi,stochastic_gradient_descent,packet,PDU role,0.11943489815528177,0.3644331040603505,6,0.06073885067672508
-E3 samsung same,multi,stochastic_gradient_descent,packet,Payload dynamics,-2.3372778504016094e-05,-7.131763288866619e-05,3,-2.3772544296222065e-05
-E3 samsung same,multi,stochastic_gradient_descent,packet,Payload shape,0.2082090392056718,0.6353106807400131,3,0.2117702269133377
-E3 samsung same,multi,stochastic_gradient_descent,packet,Shape and session span,-0.0435356954267264,-0.13284097752702168,9,-0.01476010861411352
-E3 samsung same,multi,stochastic_gradient_descent,packet,Timing,-8.829716323723814e-05,-0.00026942216869004073,5,-5.3884433738008144e-05
-E4 samsung diff,binary,multi_layer_perceptron,grouped,Burst microstructure,0.26246327340767134,0.268795730823093,4,0.06719893270577325
-E4 samsung diff,binary,multi_layer_perceptron,grouped,Channel and PHY,0.0004369263445345846,0.0004474680764672788,5,8.949361529345576e-05
-E4 samsung diff,binary,multi_layer_perceptron,grouped,Joint activity,0.0011722167437859556,0.0012004988440405652,7,0.0001714998348629379
-E4 samsung diff,binary,multi_layer_perceptron,grouped,PDU role,0.22962097651015184,0.23516104707529922,6,0.039193507845883206
-E4 samsung diff,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0073175048673795005,0.00749405447509489,3,0.0024980181583649634
-E4 samsung diff,binary,multi_layer_perceptron,grouped,Payload shape,0.0139654605679029,0.014302405555233117,3,0.004767468518411039
-E4 samsung diff,binary,multi_layer_perceptron,grouped,Shape and session span,0.3973228147361496,0.4069090313973436,9,0.04521211459970484
-E4 samsung diff,binary,multi_layer_perceptron,grouped,Timing,0.06414220334268861,0.06568976375342842,5,0.013137952750685683
-E4 samsung diff,binary,multi_layer_perceptron,packet,Burst microstructure,0.2642207457551569,0.23084692876666338,4,0.057711732191665845
-E4 samsung diff,binary,multi_layer_perceptron,packet,Channel and PHY,0.0003742240422694571,0.0003269556695165906,5,6.539113390331812e-05
-E4 samsung diff,binary,multi_layer_perceptron,packet,Joint activity,0.002010409557106,0.0017564740062127014,7,0.0002509248580303859
-E4 samsung diff,binary,multi_layer_perceptron,packet,PDU role,0.2748011644589302,0.24009093099612783,6,0.040015155166021305
-E4 samsung diff,binary,multi_layer_perceptron,packet,Payload dynamics,0.007914420625966201,0.006914747323303897,3,0.0023049157744346326
-E4 samsung diff,binary,multi_layer_perceptron,packet,Payload shape,0.011725377125903599,0.010244340543395439,3,0.003414780181131813
-E4 samsung diff,binary,multi_layer_perceptron,packet,Shape and session span,0.5248227543075226,0.4585322043221435,9,0.050948022702460384
-E4 samsung diff,binary,multi_layer_perceptron,packet,Timing,0.0587021018762273,0.05128741837263691,5,0.010257483674527381
-E4 samsung diff,binary,random_forest,grouped,Burst microstructure,0.0966262745746926,0.09662627457469276,4,0.02415656864367319
-E4 samsung diff,binary,random_forest,grouped,Channel and PHY,0.0001781238531455159,0.0001781238531455162,5,3.562477062910324e-05
-E4 samsung diff,binary,random_forest,grouped,Joint activity,0.00046656249627438434,0.0004665624962743851,7,6.665178518205502e-05
-E4 samsung diff,binary,random_forest,grouped,PDU role,0.0230280090538519,0.02302800905385194,6,0.003838001508975323
-E4 samsung diff,binary,random_forest,grouped,Payload dynamics,0.0197954982111293,0.019795498211129334,3,0.006598499403709778
-E4 samsung diff,binary,random_forest,grouped,Payload shape,0.0536476627611052,0.05364766276110529,3,0.017882554253701763
-E4 samsung diff,binary,random_forest,grouped,Shape and session span,0.3985565032826824,0.39855650328268305,9,0.04428405592029812
-E4 samsung diff,binary,random_forest,grouped,Timing,0.4077013657671171,0.40770136576711774,5,0.08154027315342355
-E4 samsung diff,binary,random_forest,packet,Burst microstructure,0.0765505850626156,0.0765505850626157,4,0.019137646265653924
-E4 samsung diff,binary,random_forest,packet,Channel and PHY,0.0013911091752530351,0.001391109175253037,5,0.00027822183505060743
-E4 samsung diff,binary,random_forest,packet,Joint activity,0.00031777728759702626,0.0003177772875970267,7,4.5396755371003815e-05
-E4 samsung diff,binary,random_forest,packet,PDU role,0.0213390845502183,0.021339084550218327,6,0.0035565140917030546
-E4 samsung diff,binary,random_forest,packet,Payload dynamics,0.026446683042418498,0.026446683042418533,3,0.00881556101413951
-E4 samsung diff,binary,random_forest,packet,Payload shape,0.0493792900054322,0.049379290005432265,3,0.01645976333514409
-E4 samsung diff,binary,random_forest,packet,Shape and session span,0.40942884774454236,0.4094288477445429,9,0.0454920941938381
-E4 samsung diff,binary,random_forest,packet,Timing,0.4151466231319217,0.41514662313192224,5,0.08302932462638445
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,Burst microstructure,0.014198083390224743,0.02718082665494598,4,0.006795206663736495
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.00014766492199542734,0.00028268989112553017,5,5.653797822510603e-05
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,Joint activity,-0.00018205264355618196,-0.000348521783579757,7,-4.978882622567957e-05
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,PDU role,0.18427975422893098,0.352785366732047,6,0.05879756112200784
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,Payload dynamics,0.010163594528306608,0.019457196684396043,3,0.006485732228132014
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,Payload shape,0.0102768717287414,0.019674054683067575,3,0.006558018227689192
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,Shape and session span,0.30216490935295426,0.5784648389926177,9,0.06427387099917975
-E4 samsung diff,binary,stochastic_gradient_descent,grouped,Timing,0.0011256921793217206,0.0021550263618002126,5,0.00043100527236004254
-E4 samsung diff,binary,stochastic_gradient_descent,packet,Burst microstructure,0.0134553508002173,0.023242384870795465,4,0.005810596217698866
-E4 samsung diff,binary,stochastic_gradient_descent,packet,Channel and PHY,6.593029032539999e-05,0.00011388608183753054,5,2.2777216367506108e-05
-E4 samsung diff,binary,stochastic_gradient_descent,packet,Joint activity,-0.00013278917628920526,-0.00022937619299674987,7,-3.2768027570964265e-05
-E4 samsung diff,binary,stochastic_gradient_descent,packet,PDU role,0.22698220346459025,0.39208251126830607,6,0.06534708521138434
-E4 samsung diff,binary,stochastic_gradient_descent,packet,Payload dynamics,0.00973446807720341,0.016815039378919802,3,0.0056050131263066
-E4 samsung diff,binary,stochastic_gradient_descent,packet,Payload shape,0.0219733585911347,0.037956145838345945,3,0.012652048612781982
-E4 samsung diff,binary,stochastic_gradient_descent,packet,Shape and session span,0.30670306761569127,0.5297900325617952,9,0.058865559173532804
-E4 samsung diff,binary,stochastic_gradient_descent,packet,Timing,-0.0005831580609064704,-0.0010073304139997653,5,-0.00020146608279995306
-E4 samsung diff,multi,multi_layer_perceptron,grouped,Burst microstructure,0.2889600242736855,0.21711478733614897,4,0.05427869683403724
-E4 samsung diff,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0038524362183616997,0.002894590254752578,5,0.0005789180509505156
-E4 samsung diff,multi,multi_layer_perceptron,grouped,Joint activity,0.0045543502996277995,0.0034219847511552963,7,0.0004888549644507566
-E4 samsung diff,multi,multi_layer_perceptron,grouped,PDU role,0.2723456977420411,0.20463134440760472,6,0.03410522406793412
-E4 samsung diff,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0107835849199724,0.008102420923122555,3,0.002700806974374185
-E4 samsung diff,multi,multi_layer_perceptron,grouped,Payload shape,0.0532362385901031,0.03999990880786792,3,0.013333302935955972
-E4 samsung diff,multi,multi_layer_perceptron,grouped,Shape and session span,0.6476269943614243,0.48660501571924447,9,0.054067223968804944
-E4 samsung diff,multi,multi_layer_perceptron,grouped,Timing,0.049549672558092,0.03722994780010353,5,0.007445989560020706
-E4 samsung diff,multi,multi_layer_perceptron,packet,Burst microstructure,0.2977216906012189,0.20830978100558392,4,0.05207744525139598
-E4 samsung diff,multi,multi_layer_perceptron,packet,Channel and PHY,0.005072917972503921,0.0035494170067945203,5,0.000709883401358904
-E4 samsung diff,multi,multi_layer_perceptron,packet,Joint activity,0.007913492030327299,0.005536908609171267,7,0.0007909869441673239
-E4 samsung diff,multi,multi_layer_perceptron,packet,PDU role,0.26278977987640356,0.1838686371356213,6,0.03064477285593688
-E4 samsung diff,multi,multi_layer_perceptron,packet,Payload dynamics,0.010556275217175,0.0073860099822884535,3,0.0024620033274294845
-E4 samsung diff,multi,multi_layer_perceptron,packet,Payload shape,0.0644111078610261,0.04506713550417566,3,0.015022378501391888
-E4 samsung diff,multi,multi_layer_perceptron,packet,Shape and session span,0.7293496580446555,0.5103110466589487,9,0.05670122740654985
-E4 samsung diff,multi,multi_layer_perceptron,packet,Timing,0.0514107689236179,0.035971064097416086,5,0.007194212819483218
-E4 samsung diff,multi,random_forest,grouped,Burst microstructure,0.0859604754159723,0.08596047541597245,4,0.02149011885399311
-E4 samsung diff,multi,random_forest,grouped,Channel and PHY,0.00025102464809613413,0.0002510246480961345,5,5.02049296192269e-05
-E4 samsung diff,multi,random_forest,grouped,Joint activity,0.0015288545298546233,0.0015288545298546257,7,0.00021840778997923226
-E4 samsung diff,multi,random_forest,grouped,PDU role,0.0765820215703267,0.07658202157032683,6,0.012763670261721137
-E4 samsung diff,multi,random_forest,grouped,Payload dynamics,0.0058134763348029,0.005813476334802909,3,0.001937825444934303
-E4 samsung diff,multi,random_forest,grouped,Payload shape,0.1185445378322616,0.11854453783226178,3,0.03951484594408726
-E4 samsung diff,multi,random_forest,grouped,Shape and session span,0.274689076913071,0.27468907691307143,9,0.030521008545896827
-E4 samsung diff,multi,random_forest,grouped,Timing,0.4366305327556133,0.436630532755614,5,0.0873261065511228
-E4 samsung diff,multi,random_forest,packet,Burst microstructure,0.0654512114085609,0.06545121140856099,4,0.016362802852140246
-E4 samsung diff,multi,random_forest,packet,Channel and PHY,0.00020208598864829568,0.00020208598864829595,5,4.041719772965919e-05
-E4 samsung diff,multi,random_forest,packet,Joint activity,0.0013757639202795352,0.001375763920279537,7,0.00019653770289707672
-E4 samsung diff,multi,random_forest,packet,PDU role,0.0788828247462334,0.07888282474623351,6,0.013147137457705585
-E4 samsung diff,multi,random_forest,packet,Payload dynamics,0.0066606924166111,0.006660692416611109,3,0.002220230805537036
-E4 samsung diff,multi,random_forest,packet,Payload shape,0.10694848174861951,0.10694848174861965,3,0.03564949391620655
-E4 samsung diff,multi,random_forest,packet,Shape and session span,0.2915705242052301,0.2915705242052305,9,0.03239672491169228
-E4 samsung diff,multi,random_forest,packet,Timing,0.4489084155658158,0.4489084155658164,5,0.08978168311316329
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0158871273609952,0.03749937333934931,4,0.009374843334837327
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,Channel and PHY,-0.00016789299350172815,-0.0003962882591247676,5,-7.925765182495353e-05
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,Joint activity,3.0342107259162518e-05,7.161836008235044e-05,7,1.0231194297478635e-05
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,PDU role,0.1253928038635615,0.2959724221568111,6,0.04932873702613518
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.005920756529874239,0.013975129330821727,3,0.004658376443607243
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,Payload shape,0.0123077701079672,0.029050794128249142,3,0.009683598042749713
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,Shape and session span,0.26317226731396476,0.6211818461780871,9,0.06902020513089857
-E4 samsung diff,multi,stochastic_gradient_descent,grouped,Timing,0.0009527421679433607,0.002248816506599158,5,0.00044976330131983155
-E4 samsung diff,multi,stochastic_gradient_descent,packet,Burst microstructure,0.015032106194197327,0.03166195948959097,4,0.007915489872397742
-E4 samsung diff,multi,stochastic_gradient_descent,packet,Channel and PHY,4.6429781919399284e-05,9.779453758848731e-05,5,1.9558907517697463e-05
-E4 samsung diff,multi,stochastic_gradient_descent,packet,Joint activity,2.8786464790186978e-05,6.063261330519792e-05,7,8.66180190074256e-06
-E4 samsung diff,multi,stochastic_gradient_descent,packet,PDU role,0.15902850324312032,0.3349599824752186,6,0.05582666374586976
-E4 samsung diff,multi,stochastic_gradient_descent,packet,Payload dynamics,0.01057391853430464,0.022271727990361336,3,0.007423909330120445
-E4 samsung diff,multi,stochastic_gradient_descent,packet,Payload shape,0.0217124232167481,0.04573263755779641,3,0.015244212519265471
-E4 samsung diff,multi,stochastic_gradient_descent,packet,Shape and session span,0.2679834152818985,0.5644505120521984,9,0.06271672356135538
-E4 samsung diff,multi,stochastic_gradient_descent,packet,Timing,0.0003630808946090873,0.0007647532839406751,5,0.000152950656788135
-E5 mixed same,binary,multi_layer_perceptron,grouped,Burst microstructure,0.0782290002084343,0.1300751488825864,4,0.0325187872206466
-E5 mixed same,binary,multi_layer_perceptron,grouped,Channel and PHY,-0.0010873341207531207,-0.0018079631244837184,5,-0.00036159262489674366
-E5 mixed same,binary,multi_layer_perceptron,grouped,Joint activity,0.0046810949767244125,0.0077834834193024355,7,0.0011119262027574908
-E5 mixed same,binary,multi_layer_perceptron,grouped,PDU role,0.12661189467102021,0.21052373168209912,6,0.03508728861368319
-E5 mixed same,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0037570346696308684,0.006247003575492262,3,0.002082334525164087
-E5 mixed same,binary,multi_layer_perceptron,grouped,Payload shape,-0.0015858403390538005,-0.002636853566539565,3,-0.0008789511888465216
-E5 mixed same,binary,multi_layer_perceptron,grouped,Shape and session span,0.3437330646842207,0.5715416206974245,9,0.06350462452193606
-E5 mixed same,binary,multi_layer_perceptron,grouped,Timing,0.0444017925380388,0.07382901174309542,5,0.014765802348619083
-E5 mixed same,binary,multi_layer_perceptron,packet,Burst microstructure,0.1274998448540298,0.13606853003676658,4,0.034017132509191646
-E5 mixed same,binary,multi_layer_perceptron,packet,Channel and PHY,0.0050338218215023,0.0053721221112306965,5,0.0010744244222461394
-E5 mixed same,binary,multi_layer_perceptron,packet,Joint activity,0.0071739496617816995,0.00765607821840061,7,0.0010937254597715158
-E5 mixed same,binary,multi_layer_perceptron,packet,PDU role,0.1761624865909554,0.188001566790105,6,0.031333594465017496
-E5 mixed same,binary,multi_layer_perceptron,packet,Payload dynamics,0.0093442201476989,0.009972202721446223,3,0.003324067573815408
-E5 mixed same,binary,multi_layer_perceptron,packet,Payload shape,0.0719292179756554,0.07676325385216543,3,0.025587751284055143
-E5 mixed same,binary,multi_layer_perceptron,packet,Shape and session span,0.4895608925769303,0.5224620554848062,9,0.058051339498311795
-E5 mixed same,binary,multi_layer_perceptron,packet,Timing,0.0503222603438035,0.053704190785079195,5,0.010740838157015839
-E5 mixed same,binary,random_forest,grouped,Burst microstructure,0.06496916499053809,0.0649691649905382,4,0.01624229124763455
-E5 mixed same,binary,random_forest,grouped,Channel and PHY,0.00038077378879406966,0.0003807737887940703,5,7.615475775881406e-05
-E5 mixed same,binary,random_forest,grouped,Joint activity,0.004288211596821,0.004288211596821008,7,0.0006126016566887154
-E5 mixed same,binary,random_forest,grouped,PDU role,0.1325160121760611,0.13251601217606132,6,0.022086002029343552
-E5 mixed same,binary,random_forest,grouped,Payload dynamics,0.013737743956506501,0.013737743956506525,3,0.004579247985502175
-E5 mixed same,binary,random_forest,grouped,Payload shape,0.031004524373533203,0.03100452437353326,3,0.01033484145784442
-E5 mixed same,binary,random_forest,grouped,Shape and session span,0.3279640985100729,0.32796409851007347,9,0.03644045539000816
-E5 mixed same,binary,random_forest,grouped,Timing,0.4251394706076714,0.42513947060767215,5,0.08502789412153443
-E5 mixed same,binary,random_forest,packet,Burst microstructure,0.0724927352583886,0.07249273525838872,4,0.01812318381459718
-E5 mixed same,binary,random_forest,packet,Channel and PHY,0.0004310959652577135,0.00043109596525771414,5,8.621919305154283e-05
-E5 mixed same,binary,random_forest,packet,Joint activity,0.0045310087268754995,0.004531008726875506,7,0.0006472869609822152
-E5 mixed same,binary,random_forest,packet,PDU role,0.15710595982882208,0.15710595982882233,6,0.026184326638137054
-E5 mixed same,binary,random_forest,packet,Payload dynamics,0.0126689010246981,0.012668901024698118,3,0.004222967008232706
-E5 mixed same,binary,random_forest,packet,Payload shape,0.0214140012715595,0.021414001271559534,3,0.007138000423853178
-E5 mixed same,binary,random_forest,packet,Shape and session span,0.3012914416227198,0.30129144162272026,9,0.03347682684696892
-E5 mixed same,binary,random_forest,packet,Timing,0.43006485630167707,0.43006485630167773,5,0.08601297126033555
-E5 mixed same,binary,stochastic_gradient_descent,grouped,Burst microstructure,-4.168693114712241e-05,-0.00010946208507038105,4,-2.7365521267595264e-05
-E5 mixed same,binary,stochastic_gradient_descent,grouped,Channel and PHY,5.210866393379199e-06,1.368276063376848e-05,5,2.7365521267536962e-06
-E5 mixed same,binary,stochastic_gradient_descent,grouped,Joint activity,1.0421732786758398e-05,2.736552126753696e-05,7,3.909360181076709e-06
-E5 mixed same,binary,stochastic_gradient_descent,grouped,PDU role,0.09074029041895351,0.23826703275652875,6,0.03971117212608812
+E1 apple same,binary,multi_layer_perceptron,grouped,Burst microstructure,0.1302095709368837,0.20946036474834878,4,0.052365091187087195
+E1 apple same,binary,multi_layer_perceptron,grouped,Channel and PHY,0.002325980182012,0.003741665484465994,5,0.0007483330968931989
+E1 apple same,binary,multi_layer_perceptron,grouped,Joint activity,0.0008794385311661458,0.0014147002726942678,6,0.00023578337878237798
+E1 apple same,binary,multi_layer_perceptron,grouped,PDU role,0.1286870889114804,0.20701123878879577,6,0.03450187313146596
+E1 apple same,binary,multi_layer_perceptron,grouped,Payload dynamics,0.003848462207415265,0.00619079144401894,3,0.0020635971480063133
+E1 apple same,binary,multi_layer_perceptron,grouped,Payload shape,0.0144899134034761,0.02330905881054837,3,0.00776968627018279
+E1 apple same,binary,multi_layer_perceptron,grouped,Shape and session span,0.3058425094619258,0.4919905896817517,9,0.05466562107575019
+E1 apple same,binary,multi_layer_perceptron,grouped,Timing,0.0353600431145352,0.05688159076937622,5,0.011376318153875244
+E1 apple same,binary,multi_layer_perceptron,packet,Burst microstructure,0.1342608985937491,0.16976384837452613,4,0.04244096209363153
+E1 apple same,binary,multi_layer_perceptron,packet,Channel and PHY,0.0018396313583824192,0.002326089742140283,5,0.00046521794842805666
+E1 apple same,binary,multi_layer_perceptron,packet,Joint activity,0.0003207134383700295,0.00040552050592083174,6,6.75867509868053e-05
+E1 apple same,binary,multi_layer_perceptron,packet,PDU role,0.1630893407490864,0.20621546857216075,6,0.03436924476202679
+E1 apple same,binary,multi_layer_perceptron,packet,Payload dynamics,0.007754350197614352,0.009804852678470519,3,0.0032682842261568396
+E1 apple same,binary,multi_layer_perceptron,packet,Payload shape,0.0511889645963362,0.06472499227400519,3,0.021574997424668396
+E1 apple same,binary,multi_layer_perceptron,packet,Shape and session span,0.3925878236195311,0.4964008170710563,9,0.05515564634122848
+E1 apple same,binary,multi_layer_perceptron,packet,Timing,0.03982688627787617,0.050358410781719966,5,0.010071682156343994
+E1 apple same,binary,random_forest,grouped,Burst microstructure,0.2267399473298726,0.22673994732987296,4,0.05668498683246824
+E1 apple same,binary,random_forest,grouped,Channel and PHY,0.0005812067515368369,0.0005812067515368378,5,0.00011624135030736756
+E1 apple same,binary,random_forest,grouped,Joint activity,0.0010137978001741436,0.0010137978001741451,6,0.0001689663000290242
+E1 apple same,binary,random_forest,grouped,PDU role,0.071302049775757,0.07130204977575712,6,0.011883674962626186
+E1 apple same,binary,random_forest,grouped,Payload dynamics,0.0016486574934991998,0.0016486574934992024,3,0.0005495524978330674
+E1 apple same,binary,random_forest,grouped,Payload shape,0.0131789683794105,0.013178968379410521,3,0.004392989459803507
+E1 apple same,binary,random_forest,grouped,Shape and session span,0.1337486204344984,0.1337486204344986,9,0.014860957826055399
+E1 apple same,binary,random_forest,grouped,Timing,0.5517867520352497,0.5517867520352506,5,0.11035735040705012
+E1 apple same,binary,random_forest,packet,Burst microstructure,0.2331276007361817,0.23312760073618213,4,0.05828190018404553
+E1 apple same,binary,random_forest,packet,Channel and PHY,0.0017495923860654,0.0017495923860654033,5,0.00034991847721308064
+E1 apple same,binary,random_forest,packet,Joint activity,0.0008096194451063642,0.0008096194451063657,6,0.00013493657418439428
+E1 apple same,binary,random_forest,packet,PDU role,0.0650721041879238,0.06507210418792392,6,0.010845350697987319
+E1 apple same,binary,random_forest,packet,Payload dynamics,0.0015876003925943702,0.0015876003925943732,3,0.0005292001308647911
+E1 apple same,binary,random_forest,packet,Payload shape,0.017876989921567,0.017876989921567034,3,0.005958996640522345
+E1 apple same,binary,random_forest,packet,Shape and session span,0.1576343961060324,0.1576343961060327,9,0.0175149329006703
+E1 apple same,binary,random_forest,packet,Timing,0.5221420968245272,0.5221420968245282,5,0.10442841936490563
+E1 apple same,binary,stochastic_gradient_descent,grouped,Burst microstructure,-0.002581972734955875,-0.0038194771592367305,4,-0.0009548692898091826
+E1 apple same,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.0024006957118185264,0.003551316523768454,5,0.0007102633047536909
+E1 apple same,binary,stochastic_gradient_descent,grouped,Joint activity,0.0007140844897909418,0.0010563354762025893,6,0.00017605591270043156
+E1 apple same,binary,stochastic_gradient_descent,grouped,PDU role,0.44837156890364127,0.6632699652840689,6,0.11054499421401148
+E1 apple same,binary,stochastic_gradient_descent,grouped,Payload dynamics,-0.00131058388349264,-0.0019387289185876927,3,-0.0006462429728625643
+E1 apple same,binary,stochastic_gradient_descent,grouped,Payload shape,0.12768149137096868,0.18887749407509943,3,0.0629591646916998
+E1 apple same,binary,stochastic_gradient_descent,grouped,Shape and session span,0.0968337763188517,0.14324488864086063,9,0.015916098737873405
+E1 apple same,binary,stochastic_gradient_descent,grouped,Timing,-0.0001249341645945564,-0.0001848134109306872,5,-3.696268218613744e-05
+E1 apple same,binary,stochastic_gradient_descent,packet,Burst microstructure,0.0013424659167454822,0.001835083670688629,4,0.00045877091767215723
+E1 apple same,binary,stochastic_gradient_descent,packet,Channel and PHY,0.00048643525224859274,0.0006649326266790681,5,0.00013298652533581362
+E1 apple same,binary,stochastic_gradient_descent,packet,Joint activity,0.0004017859804111917,0.0005492213117422375,6,9.153688529037292e-05
+E1 apple same,binary,stochastic_gradient_descent,packet,PDU role,0.48426179277619746,0.6619616164381785,6,0.11032693607302975
+E1 apple same,binary,stochastic_gradient_descent,packet,Payload dynamics,-0.0013162365649088228,-0.0017992294604268974,3,-0.0005997431534756325
+E1 apple same,binary,stochastic_gradient_descent,packet,Payload shape,0.1364033597415214,0.18645656099453076,3,0.06215218699817692
+E1 apple same,binary,stochastic_gradient_descent,packet,Shape and session span,0.10865985895762129,0.14853258495818075,9,0.01650362055090897
+E1 apple same,binary,stochastic_gradient_descent,packet,Timing,-0.00014545367836881482,-0.00019882789327217845,5,-3.976557865443569e-05
+E1 apple same,multi,multi_layer_perceptron,grouped,Burst microstructure,0.13547640336587302,0.1653120703054943,4,0.041328017576373575
+E1 apple same,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0059576448685128,0.007269683744843551,5,0.0014539367489687103
+E1 apple same,multi,multi_layer_perceptron,grouped,Joint activity,0.0029004323701966924,0.003539188138936591,6,0.0005898646898227652
+E1 apple same,multi,multi_layer_perceptron,grouped,PDU role,0.149168942836495,0.1820200872840319,6,0.030336681214005318
+E1 apple same,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0108019058584321,0.013180785556285874,3,0.004393595185428625
+E1 apple same,multi,multi_layer_perceptron,grouped,Payload shape,0.061095256176279394,0.07455012853470433,3,0.024850042844901443
+E1 apple same,multi,multi_layer_perceptron,grouped,Shape and session span,0.4231409918792786,0.516328391223771,9,0.05736982124708567
+E1 apple same,multi,multi_layer_perceptron,grouped,Timing,0.0309775485957151,0.03779966521193246,5,0.007559933042386492
+E1 apple same,multi,multi_layer_perceptron,packet,Burst microstructure,0.1365190073382569,0.15182726807445399,4,0.037956817018613496
+E1 apple same,multi,multi_layer_perceptron,packet,Channel and PHY,0.0113310799935616,0.01260166590204512,5,0.002520333180409024
+E1 apple same,multi,multi_layer_perceptron,packet,Joint activity,0.0078163468474102,0.008692815830577034,6,0.0014488026384295056
+E1 apple same,multi,multi_layer_perceptron,packet,PDU role,0.14402298645015468,0.16017268949569471,6,0.026695448249282452
+E1 apple same,multi,multi_layer_perceptron,packet,Payload dynamics,0.0139277858254195,0.01548954767126383,3,0.005163182557087943
+E1 apple same,multi,multi_layer_perceptron,packet,Payload shape,0.10470280356003811,0.11644342377079414,3,0.038814474590264714
+E1 apple same,multi,multi_layer_perceptron,packet,Shape and session span,0.4518339682028712,0.5024993834412212,9,0.05583326482680236
+E1 apple same,multi,multi_layer_perceptron,packet,Timing,0.0290192010777874,0.032273205813949976,5,0.006454641162789996
+E1 apple same,multi,random_forest,grouped,Burst microstructure,0.1323652626795458,0.13236526267954601,4,0.033091315669886504
+E1 apple same,multi,random_forest,grouped,Channel and PHY,0.0016097011163905286,0.0016097011163905314,5,0.0003219402232781063
+E1 apple same,multi,random_forest,grouped,Joint activity,0.0023053991028909003,0.002305399102890904,6,0.0003842331838151507
+E1 apple same,multi,random_forest,grouped,PDU role,0.0508498523644273,0.05084985236442739,6,0.008474975394071231
+E1 apple same,multi,random_forest,grouped,Payload dynamics,0.0039579393740217,0.0039579393740217066,3,0.0013193131246739022
+E1 apple same,multi,random_forest,grouped,Payload shape,0.0140597234923046,0.014059723492304624,3,0.004686574497434874
+E1 apple same,multi,random_forest,grouped,Shape and session span,0.1582845950024582,0.15828459500245848,9,0.017587177222495386
+E1 apple same,multi,random_forest,grouped,Timing,0.6365675268679593,0.6365675268679604,5,0.12731350537359207
+E1 apple same,multi,random_forest,packet,Burst microstructure,0.13160831429907469,0.1316083142990749,4,0.03290207857476873
+E1 apple same,multi,random_forest,packet,Channel and PHY,0.0013108745577979717,0.001310874557797974,5,0.0002621749115595948
+E1 apple same,multi,random_forest,packet,Joint activity,0.0021234155328238,0.0021234155328238033,6,0.00035390258880396724
+E1 apple same,multi,random_forest,packet,PDU role,0.0599991391972066,0.059999139197206695,6,0.009999856532867783
+E1 apple same,multi,random_forest,packet,Payload dynamics,0.0037935074697263,0.0037935074697263067,3,0.001264502489908769
+E1 apple same,multi,random_forest,packet,Payload shape,0.015494680396278201,0.015494680396278228,3,0.0051648934654260755
+E1 apple same,multi,random_forest,packet,Shape and session span,0.1662567603417681,0.16625676034176837,9,0.018472973371307596
+E1 apple same,multi,random_forest,packet,Timing,0.6194133082053227,0.6194133082053237,5,0.12388266164106473
+E1 apple same,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0330022169689992,0.04064773272426103,4,0.010161933181065258
+E1 apple same,multi,stochastic_gradient_descent,grouped,Channel and PHY,-0.005791065982386399,-0.007132663313550141,5,-0.0014265326627100282
+E1 apple same,multi,stochastic_gradient_descent,grouped,Joint activity,-0.0004556422473449,-0.000561199397766361,6,-9.353323296106018e-05
+E1 apple same,multi,stochastic_gradient_descent,grouped,PDU role,0.32835025660497547,0.4044180875169342,6,0.0674030145861557
+E1 apple same,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.010757811447399,0.013250038469313503,3,0.004416679489771168
+E1 apple same,multi,stochastic_gradient_descent,grouped,Payload shape,0.1643288463187291,0.20239837312518666,3,0.06746612437506222
+E1 apple same,multi,stochastic_gradient_descent,grouped,Shape and session span,0.2754688093284176,0.33928576816430467,9,0.03769841868492274
+E1 apple same,multi,stochastic_gradient_descent,grouped,Timing,-0.0026689367122715445,-0.003287240558423357,5,-0.0006574481116846714
+E1 apple same,multi,stochastic_gradient_descent,packet,Burst microstructure,0.0572121775727118,0.0540872889742496,4,0.0135218222435624
+E1 apple same,multi,stochastic_gradient_descent,packet,Channel and PHY,-0.0015451472718491,-0.001460752422752337,5,-0.00029215048455046743
+E1 apple same,multi,stochastic_gradient_descent,packet,Joint activity,-0.0013066986187858537,-0.001235327666154647,6,-0.00020588794435910782
+E1 apple same,multi,stochastic_gradient_descent,packet,PDU role,0.3527156320975732,0.3334505542067641,6,0.05557509236779402
+E1 apple same,multi,stochastic_gradient_descent,packet,Payload dynamics,0.011695906432748501,0.01105708431111318,3,0.00368569477037106
+E1 apple same,multi,stochastic_gradient_descent,packet,Payload shape,0.1995040268016286,0.18860725822631294,3,0.06286908607543765
+E1 apple same,multi,stochastic_gradient_descent,packet,Shape and session span,0.4339360123039504,0.41023473479904504,9,0.045581637199893894
+E1 apple same,multi,stochastic_gradient_descent,packet,Timing,0.0027111611853284966,0.002563079482515158,5,0.0005126158965030315
+E2 apple diff,binary,multi_layer_perceptron,grouped,Burst microstructure,0.0892169865179394,0.11971450862814684,4,0.02992862715703671
+E2 apple diff,binary,multi_layer_perceptron,grouped,Channel and PHY,0.0006780554213693639,0.0009098387511167785,5,0.00018196775022335572
+E2 apple diff,binary,multi_layer_perceptron,grouped,Joint activity,0.0003706468754119443,0.0004973470893412967,6,8.289118155688279e-05
+E2 apple diff,binary,multi_layer_perceptron,grouped,PDU role,0.0516059900750955,0.06924674308369332,6,0.011541123847282219
+E2 apple diff,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0021465899609153585,0.0028803703467996304,3,0.0009601234489332102
+E2 apple diff,binary,multi_layer_perceptron,grouped,Payload shape,0.09594132888322869,0.128737469092589,3,0.04291248969752967
+E2 apple diff,binary,multi_layer_perceptron,grouped,Shape and session span,0.454490360546309,0.6098512437212874,9,0.06776124930236527
+E2 apple diff,binary,multi_layer_perceptron,grouped,Timing,0.0507979447542927,0.06816247928702575,5,0.01363249585740515
+E2 apple diff,binary,multi_layer_perceptron,packet,Burst microstructure,0.1092996496085132,0.13956812914145056,4,0.03489203228536264
+E2 apple diff,binary,multi_layer_perceptron,packet,Channel and PHY,0.0011818142492537,0.0015090954486298702,5,0.00030181908972597404
+E2 apple diff,binary,multi_layer_perceptron,packet,Joint activity,0.0008495912099321874,0.0010848694952817221,6,0.0001808115825469537
+E2 apple diff,binary,multi_layer_perceptron,packet,PDU role,0.08736081671497176,0.11155374964924035,6,0.018592291608206725
+E2 apple diff,binary,multi_layer_perceptron,packet,Payload dynamics,0.0037202059090712903,0.004750446873432684,3,0.001583482291144228
+E2 apple diff,binary,multi_layer_perceptron,packet,Payload shape,0.0822182809188043,0.1049870854130347,3,0.03499569513767823
+E2 apple diff,binary,multi_layer_perceptron,packet,Shape and session span,0.4468399878877018,0.570583907253601,9,0.06339821191706678
+E2 apple diff,binary,multi_layer_perceptron,packet,Timing,0.0516572219578666,0.06596271672532927,5,0.013192543345065855
+E2 apple diff,binary,random_forest,grouped,Burst microstructure,0.3456972152597818,0.34569721525978225,4,0.08642430381494556
+E2 apple diff,binary,random_forest,grouped,Channel and PHY,0.0016856632104675,0.0016856632104675022,5,0.0003371326420935004
+E2 apple diff,binary,random_forest,grouped,Joint activity,0.0017536492036488265,0.0017536492036488288,6,0.0002922748672748048
+E2 apple diff,binary,random_forest,grouped,PDU role,0.0549460296878097,0.054946029687809775,6,0.009157671614634962
+E2 apple diff,binary,random_forest,grouped,Payload dynamics,0.0013168773014013157,0.0013168773014013175,3,0.0004389591004671058
+E2 apple diff,binary,random_forest,grouped,Payload shape,0.008788139093378399,0.008788139093378411,3,0.0029293796977928038
+E2 apple diff,binary,random_forest,grouped,Shape and session span,0.123469159416907,0.12346915941690717,9,0.013718795490767464
+E2 apple diff,binary,random_forest,grouped,Timing,0.4623432668266041,0.4623432668266047,5,0.09246865336532094
+E2 apple diff,binary,random_forest,packet,Burst microstructure,0.331450678221743,0.3314506782217436,4,0.0828626695554359
+E2 apple diff,binary,random_forest,packet,Channel and PHY,0.0016003311930392,0.0016003311930392029,5,0.00032006623860784055
+E2 apple diff,binary,random_forest,packet,Joint activity,0.0015119161589477001,0.0015119161589477027,6,0.00025198602649128377
+E2 apple diff,binary,random_forest,packet,PDU role,0.0602366760105039,0.060236676010504,6,0.010039446001750668
+E2 apple diff,binary,random_forest,packet,Payload dynamics,0.0016871029922543319,0.001687102992254335,3,0.0005623676640847783
+E2 apple diff,binary,random_forest,packet,Payload shape,0.0129377999890267,0.012937799989026723,3,0.004312599996342241
+E2 apple diff,binary,random_forest,packet,Shape and session span,0.1506602672069165,0.15066026720691678,9,0.016740029689657418
+E2 apple diff,binary,random_forest,packet,Timing,0.4399152282275669,0.4399152282275677,5,0.08798304564551354
+E2 apple diff,binary,stochastic_gradient_descent,grouped,Burst microstructure,-0.0024627816081861003,-0.006958368902742387,4,-0.0017395922256855968
+E2 apple diff,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.0004936102937945907,0.0013946516845005886,5,0.0002789303369001177
+E2 apple diff,binary,stochastic_gradient_descent,grouped,Joint activity,7.202143076699555e-05,0.0002034901034319427,6,3.391501723865711e-05
+E2 apple diff,binary,stochastic_gradient_descent,grouped,PDU role,0.1862175574195246,0.5261410335311997,6,0.08769017225519994
+E2 apple diff,binary,stochastic_gradient_descent,grouped,Payload dynamics,0.0002582231786042,0.0007295864684039748,3,0.00024319548946799162
+E2 apple diff,binary,stochastic_gradient_descent,grouped,Payload shape,0.16639058451539218,0.4701216970082003,3,0.15670723233606676
+E2 apple diff,binary,stochastic_gradient_descent,grouped,Shape and session span,-0.0593368758508631,-0.16765102936213402,9,-0.018627892151348226
+E2 apple diff,binary,stochastic_gradient_descent,grouped,Timing,0.0004988801545823297,0.0014095412042636477,5,0.00028190824085272956
+E2 apple diff,binary,stochastic_gradient_descent,packet,Burst microstructure,0.0007388501968247294,0.002186021747588373,4,0.0005465054368970932
+E2 apple diff,binary,stochastic_gradient_descent,packet,Channel and PHY,0.0004343124107797112,0.0012849917064273382,5,0.00025699834128546764
+E2 apple diff,binary,stochastic_gradient_descent,packet,Joint activity,-0.0004014361725139462,-0.0011877214178942649,6,-0.00019795356964904414
+E2 apple diff,binary,stochastic_gradient_descent,packet,PDU role,0.2037686551023057,0.602886367825037,6,0.10048106130417284
+E2 apple diff,binary,stochastic_gradient_descent,packet,Payload dynamics,-0.00010381969978815413,-0.0003071693322142252,3,-0.00010238977740474173
+E2 apple diff,binary,stochastic_gradient_descent,packet,Payload shape,0.1330466756066964,0.3936426187209473,3,0.13121420624031577
+E2 apple diff,binary,stochastic_gradient_descent,packet,Shape and session span,-0.0595042609335123,-0.17605410275838124,9,-0.01956156697315347
+E2 apple diff,binary,stochastic_gradient_descent,packet,Timing,-0.00027339187610849646,-0.0008088792414965441,5,-0.00016177584829930882
+E2 apple diff,multi,multi_layer_perceptron,grouped,Burst microstructure,0.1407597382635807,0.11868780002991969,4,0.029671950007479922
+E2 apple diff,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0136770453647181,0.011532405823376014,5,0.0023064811646752027
+E2 apple diff,multi,multi_layer_perceptron,grouped,Joint activity,0.0087795880725483,0.007402898061293774,6,0.0012338163435489623
+E2 apple diff,multi,multi_layer_perceptron,grouped,PDU role,0.1040112423696806,0.08770168009349157,6,0.014616946682248595
+E2 apple diff,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0161029379473891,0.013577904467363025,3,0.004525968155787675
+E2 apple diff,multi,multi_layer_perceptron,grouped,Payload shape,0.1520267006279916,0.12818803775803872,3,0.04272934591934624
+E2 apple diff,multi,multi_layer_perceptron,grouped,Shape and session span,0.7135303675727896,0.6016446934788442,9,0.06684941038653824
+E2 apple diff,multi,multi_layer_perceptron,grouped,Timing,0.0370787405032714,0.031264580287673024,5,0.0062529160575346045
+E2 apple diff,multi,multi_layer_perceptron,packet,Burst microstructure,0.1597110351689232,0.1159199143985291,4,0.028979978599632274
+E2 apple diff,multi,multi_layer_perceptron,packet,Channel and PHY,0.0057637236665657,0.0041833700053249545,5,0.0008366740010649909
+E2 apple diff,multi,multi_layer_perceptron,packet,Joint activity,0.0124964311978196,0.00907003848047329,6,0.0015116730800788817
+E2 apple diff,multi,multi_layer_perceptron,packet,PDU role,0.0871185707487995,0.06323155599762885,6,0.010538592666271475
+E2 apple diff,multi,multi_layer_perceptron,packet,Payload dynamics,0.010463295410304099,0.007594367583968814,3,0.002531455861322938
+E2 apple diff,multi,multi_layer_perceptron,packet,Payload shape,0.14486481809923418,0.10514437712873372,3,0.0350481257095779
+E2 apple diff,multi,multi_layer_perceptron,packet,Shape and session span,0.9087459445429769,0.6595771669128214,9,0.07328635187920238
+E2 apple diff,multi,multi_layer_perceptron,packet,Timing,0.0486066531124279,0.03527920949251981,5,0.0070558418985039615
+E2 apple diff,multi,random_forest,grouped,Burst microstructure,0.2050491411649945,0.20504914116499492,4,0.05126228529124873
+E2 apple diff,multi,random_forest,grouped,Channel and PHY,0.0012484614975862,0.0012484614975862027,5,0.0002496922995172405
+E2 apple diff,multi,random_forest,grouped,Joint activity,0.0018120557546578001,0.0018120557546578038,6,0.0003020092924429673
+E2 apple diff,multi,random_forest,grouped,PDU role,0.0293215509813308,0.02932155098133086,6,0.004886925163555143
+E2 apple diff,multi,random_forest,grouped,Payload dynamics,0.0025417093703830706,0.002541709370383076,3,0.0008472364567943586
+E2 apple diff,multi,random_forest,grouped,Payload shape,0.0199098058524871,0.01990980585248714,3,0.006636601950829046
+E2 apple diff,multi,random_forest,grouped,Shape and session span,0.1808276648919485,0.18082766489194885,9,0.020091962765772093
+E2 apple diff,multi,random_forest,grouped,Timing,0.5592896104866101,0.5592896104866112,5,0.11185792209732223
+E2 apple diff,multi,random_forest,packet,Burst microstructure,0.2045901500090118,0.20459015000901215,4,0.05114753750225304
+E2 apple diff,multi,random_forest,packet,Channel and PHY,0.0013105446904504,0.0013105446904504024,5,0.0002621089380900805
+E2 apple diff,multi,random_forest,packet,Joint activity,0.001621211194947,0.0016212111949470028,6,0.00027020186582450044
+E2 apple diff,multi,random_forest,packet,PDU role,0.029384006183879,0.02938400618387905,6,0.004897334363979842
+E2 apple diff,multi,random_forest,packet,Payload dynamics,0.0031779731951564003,0.003177973195156406,3,0.0010593243983854687
+E2 apple diff,multi,random_forest,packet,Payload shape,0.0177091284975043,0.01770912849750433,3,0.0059030428325014435
+E2 apple diff,multi,random_forest,packet,Shape and session span,0.1812774860175328,0.18127748601753313,9,0.020141942890837015
+E2 apple diff,multi,random_forest,packet,Timing,0.5609295002115166,0.5609295002115176,5,0.11218590004230351
+E2 apple diff,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0850292038118656,0.11144649048888641,4,0.027861622622221603
+E2 apple diff,multi,stochastic_gradient_descent,grouped,Channel and PHY,0.00015985244389773578,0.00020951617879301162,5,4.1903235758602326e-05
+E2 apple diff,multi,stochastic_gradient_descent,grouped,Joint activity,0.0027578938123048002,0.003614729678081434,6,0.0006024549463469057
+E2 apple diff,multi,stochastic_gradient_descent,grouped,PDU role,0.16003513240525188,0.20975562585475727,6,0.03495927097579288
+E2 apple diff,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.0021729392648543,0.0028480386062337665,3,0.0009493462020779222
+E2 apple diff,multi,stochastic_gradient_descent,grouped,Payload shape,0.1714074919854198,0.2246612054317651,3,0.07488706847725503
+E2 apple diff,multi,stochastic_gradient_descent,grouped,Shape and session span,0.3364806113038505,0.4410200444818971,9,0.04900222716465523
+E2 apple diff,multi,stochastic_gradient_descent,grouped,Timing,0.0049167801150581105,0.006444349279586027,5,0.0012888698559172054
+E2 apple diff,multi,stochastic_gradient_descent,packet,Burst microstructure,0.1382359302677684,0.14913420398288596,4,0.03728355099572149
+E2 apple diff,multi,stochastic_gradient_descent,packet,Channel and PHY,0.0079370160487951,0.0085627562106582,5,0.0017125512421316401
+E2 apple diff,multi,stochastic_gradient_descent,packet,Joint activity,0.0016818791365660998,0.0018144754821799922,6,0.00030241258036333205
+E2 apple diff,multi,stochastic_gradient_descent,packet,PDU role,0.1575983042782367,0.1700230729598352,6,0.028337178826639203
+E2 apple diff,multi,stochastic_gradient_descent,packet,Payload dynamics,1.5572954968240003e-05,1.6800698909112166e-05,3,5.600232969704055e-06
+E2 apple diff,multi,stochastic_gradient_descent,packet,Payload shape,0.16945278366570038,0.18281213831828738,3,0.060937379439429125
+E2 apple diff,multi,stochastic_gradient_descent,packet,Shape and session span,0.4501362633559711,0.4856242019668016,9,0.05395824466297796
+E2 apple diff,multi,stochastic_gradient_descent,packet,Timing,0.0018652939395250047,0.0020123503804424735,5,0.0004024700760884947
+E3 samsung same,binary,multi_layer_perceptron,grouped,Burst microstructure,0.2413902445505354,0.22728387216220428,4,0.05682096804055107
+E3 samsung same,binary,multi_layer_perceptron,grouped,Channel and PHY,0.0006793562501659599,0.0006396560035092437,5,0.00012793120070184874
+E3 samsung same,binary,multi_layer_perceptron,grouped,Joint activity,0.006621730542687901,0.0062347695987431,6,0.0010391282664571832
+E3 samsung same,binary,multi_layer_perceptron,grouped,PDU role,0.208914004304656,0.19670547969196425,6,0.032784246615327375
+E3 samsung same,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0063630968724811,0.005991249972895843,3,0.001997083324298614
+E3 samsung same,binary,multi_layer_perceptron,grouped,Payload shape,0.1029982019645529,0.0969791890796459,3,0.032326396359881965
+E3 samsung same,binary,multi_layer_perceptron,grouped,Shape and session span,0.4606823677381066,0.43376099382694444,9,0.0481956659807716
+E3 samsung same,binary,multi_layer_perceptron,grouped,Timing,0.0344159927724289,0.03240478966409302,5,0.006480957932818604
+E3 samsung same,binary,multi_layer_perceptron,packet,Burst microstructure,0.253714973294436,0.218042808223,4,0.05451070205575
+E3 samsung same,binary,multi_layer_perceptron,packet,Channel and PHY,0.002123460210008434,0.0018249030450509644,5,0.00036498060901019285
+E3 samsung same,binary,multi_layer_perceptron,packet,Joint activity,0.0042330698846073,0.0036379029312269117,6,0.0006063171552044853
+E3 samsung same,binary,multi_layer_perceptron,packet,PDU role,0.2585349596170323,0.22218510751156315,6,0.03703085125192719
+E3 samsung same,binary,multi_layer_perceptron,packet,Payload dynamics,0.0048727914888457005,0.004187680081774465,3,0.0013958933605914884
+E3 samsung same,binary,multi_layer_perceptron,packet,Payload shape,0.112195396428293,0.0964207945209761,3,0.03214026484032537
+E3 samsung same,binary,multi_layer_perceptron,packet,Shape and session span,0.4970178065945852,0.42713741676158246,9,0.04745971297350916
+E3 samsung same,binary,multi_layer_perceptron,packet,Timing,0.030909201083804003,0.026563386924826085,5,0.005312677384965217
+E3 samsung same,binary,random_forest,grouped,Burst microstructure,0.1125348893972986,0.11253488939729876,4,0.02813372234932469
+E3 samsung same,binary,random_forest,grouped,Channel and PHY,6.995051302688414e-05,6.995051302688423e-05,5,1.3990102605376847e-05
+E3 samsung same,binary,random_forest,grouped,Joint activity,0.0009400378855352089,0.0009400378855352103,6,0.00015667298092253505
+E3 samsung same,binary,random_forest,grouped,PDU role,0.054226239988718096,0.05422623998871817,6,0.009037706664786363
+E3 samsung same,binary,random_forest,grouped,Payload dynamics,0.009706655594233433,0.009706655594233447,3,0.0032355518647444823
+E3 samsung same,binary,random_forest,grouped,Payload shape,0.1035926615035644,0.10359266150356455,3,0.03453088716785485
+E3 samsung same,binary,random_forest,grouped,Shape and session span,0.3567649680008677,0.3567649680008682,9,0.03964055200009647
+E3 samsung same,binary,random_forest,grouped,Timing,0.3621645971167543,0.3621645971167548,5,0.07243291942335096
+E3 samsung same,binary,random_forest,packet,Burst microstructure,0.1166149334899715,0.11661493348997168,4,0.02915373337249292
+E3 samsung same,binary,random_forest,packet,Channel and PHY,3.0474951565751813e-05,3.047495156575186e-05,5,6.094990313150372e-06
+E3 samsung same,binary,random_forest,packet,Joint activity,0.0012466548826878076,0.0012466548826878096,6,0.0002077758137813016
+E3 samsung same,binary,random_forest,packet,PDU role,0.0310397603613884,0.03103976036138845,6,0.005173293393564741
+E3 samsung same,binary,random_forest,packet,Payload dynamics,0.007841657993332649,0.007841657993332661,3,0.0026138859977775535
+E3 samsung same,binary,random_forest,packet,Payload shape,0.09983540063167559,0.09983540063167574,3,0.03327846687722525
+E3 samsung same,binary,random_forest,packet,Shape and session span,0.3572113833387109,0.35721138333871144,9,0.03969015370430127
+E3 samsung same,binary,random_forest,packet,Timing,0.3861797343506659,0.3861797343506665,5,0.0772359468701333
+E3 samsung same,binary,stochastic_gradient_descent,grouped,Burst microstructure,0.0083170211069877,0.02233815542503197,4,0.0055845388562579925
+E3 samsung same,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.00026306232894319,0.0007065422961914523,5,0.00014130845923829047
+E3 samsung same,binary,stochastic_gradient_descent,grouped,Joint activity,0.0007635007661581514,0.0020506379101578247,6,0.00034177298502630413
+E3 samsung same,binary,stochastic_gradient_descent,grouped,PDU role,0.18421891745865865,0.4947818164084332,6,0.08246363606807221
+E3 samsung same,binary,stochastic_gradient_descent,grouped,Payload dynamics,0.0005580110007882861,0.0014987260828295509,3,0.0004995753609431836
+E3 samsung same,binary,stochastic_gradient_descent,grouped,Payload shape,0.038777335896050605,0.10414956810520581,3,0.034716522701735274
+E3 samsung same,binary,stochastic_gradient_descent,grouped,Shape and session span,0.1381307517205339,0.37099655768786927,9,0.04122183974309659
+E3 samsung same,binary,stochastic_gradient_descent,grouped,Timing,0.0012949398145278425,0.003477996084280924,5,0.0006955992168561848
+E3 samsung same,binary,stochastic_gradient_descent,packet,Burst microstructure,-0.002050744899107332,-0.005209146460792431,4,-0.0013022866151981077
+E3 samsung same,binary,stochastic_gradient_descent,packet,Channel and PHY,-0.0001644751079908417,-0.00041778717921077895,5,-8.35574358421558e-05
+E3 samsung same,binary,stochastic_gradient_descent,packet,Joint activity,2.9432387745759517e-05,7.476191627989968e-05,6,1.246031937998328e-05
+E3 samsung same,binary,stochastic_gradient_descent,packet,PDU role,0.18864256096399717,0.4791755079962265,6,0.07986258466603775
+E3 samsung same,binary,stochastic_gradient_descent,packet,Payload dynamics,-2.7701070819463603e-05,-7.03641564985392e-05,3,-2.3454718832846403e-05
+E3 samsung same,binary,stochastic_gradient_descent,packet,Payload shape,0.20500956552601746,0.5207497300874937,3,0.1735832433624979
+E3 samsung same,binary,stochastic_gradient_descent,packet,Shape and session span,-0.0370683610488314,-0.09415823579468519,9,-0.010462026199409466
+E3 samsung same,binary,stochastic_gradient_descent,packet,Timing,-0.0001289831110032244,-0.00032763310369656953,5,-6.552662073931391e-05
+E3 samsung same,multi,multi_layer_perceptron,grouped,Burst microstructure,0.2409650933118394,0.2349677456131184,4,0.0587419364032796
+E3 samsung same,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0004694378260599105,0.0004577540513391897,5,9.155081026783794e-05
+E3 samsung same,multi,multi_layer_perceptron,grouped,Joint activity,0.0084179945261777,0.00820848019609138,6,0.0013680800326818967
+E3 samsung same,multi,multi_layer_perceptron,grouped,PDU role,0.1657407817468401,0.16161568179011207,6,0.02693594696501868
+E3 samsung same,multi,multi_layer_perceptron,grouped,Payload dynamics,0.007743952666495401,0.007551214473319399,3,0.0025170714911064663
+E3 samsung same,multi,multi_layer_perceptron,grouped,Payload shape,0.10627895235648921,0.10363378984943346,3,0.03454459661647782
+E3 samsung same,multi,multi_layer_perceptron,grouped,Shape and session span,0.4674387295063815,0.4558047100300824,9,0.050644967781120265
+E3 samsung same,multi,multi_layer_perceptron,grouped,Timing,0.0284691898211707,0.02776062399650376,5,0.005552124799300752
+E3 samsung same,multi,multi_layer_perceptron,packet,Burst microstructure,0.22881171062768882,0.21379935679250425,4,0.05344983919812606
+E3 samsung same,multi,multi_layer_perceptron,packet,Channel and PHY,0.0027198988910914,0.002541446116812595,5,0.000508289223362519
+E3 samsung same,multi,multi_layer_perceptron,packet,Joint activity,0.0105783464192035,0.009884300301543721,6,0.00164738338359062
+E3 samsung same,multi,multi_layer_perceptron,packet,PDU role,0.1793713588240895,0.16760279025223587,6,0.027933798375372645
+E3 samsung same,multi,multi_layer_perceptron,packet,Payload dynamics,0.0086046451233129,0.008040093698637101,3,0.0026800312328790336
+E3 samsung same,multi,multi_layer_perceptron,packet,Payload shape,0.0861875535626173,0.08053278158122922,3,0.026844260527076405
+E3 samsung same,multi,multi_layer_perceptron,packet,Shape and session span,0.5252400038088971,0.49077896698546686,9,0.05453099633171854
+E3 samsung same,multi,multi_layer_perceptron,packet,Timing,0.0287035033197999,0.026820264271570495,5,0.005364052854314099
+E3 samsung same,multi,random_forest,grouped,Burst microstructure,0.07618363928446631,0.07618363928446643,4,0.01904590982111661
+E3 samsung same,multi,random_forest,grouped,Channel and PHY,0.00018860637492626274,0.00018860637492626304,5,3.7721274985252607e-05
+E3 samsung same,multi,random_forest,grouped,Joint activity,0.0013254162682628462,0.0013254162682628484,6,0.0002209027113771414
+E3 samsung same,multi,random_forest,grouped,PDU role,0.08427656332104631,0.08427656332104644,6,0.014046093886841074
+E3 samsung same,multi,random_forest,grouped,Payload dynamics,0.0020538345419,0.002053834541900003,3,0.0006846115139666677
+E3 samsung same,multi,random_forest,grouped,Payload shape,0.10869985694695801,0.10869985694695818,3,0.036233285648986056
+E3 samsung same,multi,random_forest,grouped,Shape and session span,0.248272692439634,0.2482726924396344,9,0.027585854715514932
+E3 samsung same,multi,random_forest,grouped,Timing,0.4789993908228047,0.4789993908228054,5,0.09579987816456108
+E3 samsung same,multi,random_forest,packet,Burst microstructure,0.0972758499576272,0.09727584995762732,4,0.02431896248940683
+E3 samsung same,multi,random_forest,packet,Channel and PHY,7.708435160786153e-05,7.708435160786164e-05,5,1.5416870321572327e-05
+E3 samsung same,multi,random_forest,packet,Joint activity,0.0008452269268526331,0.0008452269268526342,6,0.00014087115447543902
+E3 samsung same,multi,random_forest,packet,PDU role,0.0827517349577156,0.0827517349577157,6,0.013791955826285951
+E3 samsung same,multi,random_forest,packet,Payload dynamics,0.0018648360140845,0.0018648360140845024,3,0.0006216120046948342
+E3 samsung same,multi,random_forest,packet,Payload shape,0.1214389934526527,0.12143899345265287,3,0.04047966448421762
+E3 samsung same,multi,random_forest,packet,Shape and session span,0.2494418408742182,0.24944184087421853,9,0.027715760097135392
+E3 samsung same,multi,random_forest,packet,Timing,0.44630443346523996,0.44630443346524057,5,0.08926088669304812
+E3 samsung same,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0010354204125738152,0.002698030599221198,4,0.0006745076498052995
+E3 samsung same,multi,stochastic_gradient_descent,grouped,Channel and PHY,6.111549056257992e-05,0.00015925073682328999,5,3.1850147364657994e-05
+E3 samsung same,multi,stochastic_gradient_descent,grouped,Joint activity,-0.0003950363592878243,-0.0010293598351167397,6,-0.00017155997251945662
+E3 samsung same,multi,stochastic_gradient_descent,grouped,PDU role,0.1346090822933368,0.35075551780723263,6,0.058459252967872105
+E3 samsung same,multi,stochastic_gradient_descent,grouped,Payload dynamics,-0.00037289306560601217,-0.0009716602927901957,3,-0.00032388676426339856
+E3 samsung same,multi,stochastic_gradient_descent,grouped,Payload shape,0.2074676043613432,0.5406054759173644,3,0.18020182530578813
+E3 samsung same,multi,stochastic_gradient_descent,grouped,Shape and session span,0.0403636814554347,0.10517703373576903,9,0.011686337081752115
+E3 samsung same,multi,stochastic_gradient_descent,grouped,Timing,0.00023206171778814046,0.0006046912035893457,5,0.00012093824071786913
+E3 samsung same,multi,stochastic_gradient_descent,packet,Burst microstructure,-0.0009764627463881964,-0.0029756173482716926,4,-0.0007439043370679231
+E3 samsung same,multi,stochastic_gradient_descent,packet,Channel and PHY,-6.752136012260213e-05,-0.00020576077408265993,5,-4.1152154816531985e-05
+E3 samsung same,multi,stochastic_gradient_descent,packet,Joint activity,8.050623706916672e-05,0.0002453301537136675,6,4.0888358952277914e-05
+E3 samsung same,multi,stochastic_gradient_descent,packet,PDU role,0.11982877275599667,0.3651594250305341,6,0.060859904171755685
+E3 samsung same,multi,stochastic_gradient_descent,packet,Payload dynamics,-2.770107081957463e-05,-8.441467654687109e-05,3,-2.8138225515623696e-05
+E3 samsung same,multi,stochastic_gradient_descent,packet,Payload shape,0.2082453968611224,0.6345952448157522,3,0.21153174827191742
+E3 samsung same,multi,stochastic_gradient_descent,packet,Shape and session span,-0.043169521896830966,-0.13155235952210795,9,-0.014616928835789772
+E3 samsung same,multi,stochastic_gradient_descent,packet,Timing,-9.175979708966276e-05,-0.0002796236160609675,5,-5.5924723212193496e-05
+E4 samsung diff,binary,multi_layer_perceptron,grouped,Burst microstructure,0.2536064122986671,0.24205387705929304,4,0.06051346926482326
+E4 samsung diff,binary,multi_layer_perceptron,grouped,Channel and PHY,0.0015514930845276999,0.0014808179057331549,5,0.000296163581146631
+E4 samsung diff,binary,multi_layer_perceptron,grouped,Joint activity,0.0012308781511537,0.0011748079473773365,6,0.0001958013245628894
+E4 samsung diff,binary,multi_layer_perceptron,grouped,PDU role,0.23604136640622977,0.22528897186446012,6,0.03754816197741002
+E4 samsung diff,binary,multi_layer_perceptron,grouped,Payload dynamics,0.005791296872234199,0.005527485872379154,3,0.0018424952907930513
+E4 samsung diff,binary,multi_layer_perceptron,grouped,Payload shape,0.0194907582998303,0.018602895607164088,3,0.006200965202388029
+E4 samsung diff,binary,multi_layer_perceptron,grouped,Shape and session span,0.4676143518167329,0.44631311093392,9,0.04959034565932444
+E4 samsung diff,binary,multi_layer_perceptron,grouped,Timing,0.0624005663860017,0.059558032809673145,5,0.011911606561934629
+E4 samsung diff,binary,multi_layer_perceptron,packet,Burst microstructure,0.2473100905845042,0.23547526610958822,4,0.058868816527397054
+E4 samsung diff,binary,multi_layer_perceptron,packet,Channel and PHY,0.0015396115684442296,0.0014659347013620046,5,0.0002931869402724009
+E4 samsung diff,binary,multi_layer_perceptron,packet,Joint activity,0.0014031080096014272,0.0013359634099866873,6,0.00022266056833111455
+E4 samsung diff,binary,multi_layer_perceptron,packet,PDU role,0.21505067810696463,0.20475960173967042,6,0.03412660028994507
+E4 samsung diff,binary,multi_layer_perceptron,packet,Payload dynamics,0.006444453730400501,0.006136059606425414,3,0.002045353202141805
+E4 samsung diff,binary,multi_layer_perceptron,packet,Payload shape,0.011839594389425,0.011273020170306484,3,0.0037576733901021615
+E4 samsung diff,binary,multi_layer_perceptron,packet,Shape and session span,0.5091517743141153,0.48478672772075504,9,0.053865191968972784
+E4 samsung diff,binary,multi_layer_perceptron,packet,Timing,0.0575199996285614,0.054767426541905834,5,0.010953485308381167
+E4 samsung diff,binary,random_forest,grouped,Burst microstructure,0.1155814349784524,0.11558143497845255,4,0.028895358744613138
+E4 samsung diff,binary,random_forest,grouped,Channel and PHY,6.275433927544005e-05,6.275433927544013e-05,5,1.2550867855088026e-05
+E4 samsung diff,binary,random_forest,grouped,Joint activity,0.0001989686107084019,0.00019896861070840217,6,3.316143511806703e-05
+E4 samsung diff,binary,random_forest,grouped,PDU role,0.017357990077969898,0.017357990077969922,6,0.0028929983463283205
+E4 samsung diff,binary,random_forest,grouped,Payload dynamics,0.014221750050211165,0.014221750050211184,3,0.004740583350070395
+E4 samsung diff,binary,random_forest,grouped,Payload shape,0.0619444243274293,0.06194442432742938,3,0.02064814144247646
+E4 samsung diff,binary,random_forest,grouped,Shape and session span,0.3673514661476165,0.367351466147617,9,0.040816829571957446
+E4 samsung diff,binary,random_forest,grouped,Timing,0.4232812114683356,0.42328121146833614,5,0.08465624229366722
+E4 samsung diff,binary,random_forest,packet,Burst microstructure,0.10062865826321041,0.10062865826321055,4,0.025157164565802637
+E4 samsung diff,binary,random_forest,packet,Channel and PHY,2.932594323668993e-05,2.932594323668997e-05,5,5.865188647337994e-06
+E4 samsung diff,binary,random_forest,packet,Joint activity,7.285856899076024e-05,7.285856899076035e-05,6,1.2143094831793392e-05
+E4 samsung diff,binary,random_forest,packet,PDU role,0.0112074655201656,0.011207465520165615,6,0.0018679109200276025
+E4 samsung diff,binary,random_forest,packet,Payload dynamics,0.011991383135490799,0.011991383135490816,3,0.003997127711830272
+E4 samsung diff,binary,random_forest,packet,Payload shape,0.059370182042272804,0.05937018204227289,3,0.01979006068075763
+E4 samsung diff,binary,random_forest,packet,Shape and session span,0.410718870101509,0.4107188701015096,9,0.045635430011278844
+E4 samsung diff,binary,random_forest,packet,Timing,0.4059812564251225,0.4059812564251231,5,0.08119625128502463
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,Burst microstructure,0.014203140408101445,0.027183928516121204,4,0.006795982129030301
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,Channel and PHY,0.00010923158613371787,0.000209062470963662,5,4.1812494192732396e-05
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,Joint activity,-0.00016384737920034024,-0.00031359370644504025,6,-5.2265617740840043e-05
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,PDU role,0.18428177703608192,0.3527038746244617,6,0.05878397910407695
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,Payload dynamics,0.010087739260158326,0.019307306346207507,3,0.006435768782069169
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,Payload shape,0.0103668866469444,0.019841577105336686,3,0.006613859035112229
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,Shape and session span,0.3022124453209942,0.5784158484839094,9,0.06426842760932326
+E4 samsung diff,binary,stochastic_gradient_descent,grouped,Timing,0.0012217755189766573,0.002338402453000035,5,0.00046768049060000696
+E4 samsung diff,binary,stochastic_gradient_descent,packet,Burst microstructure,0.013393134892445448,0.023144604433147396,4,0.005786151108286849
+E4 samsung diff,binary,stochastic_gradient_descent,packet,Channel and PHY,3.9929612450761984e-05,6.900214869507837e-05,5,1.3800429739015674e-05
+E4 samsung diff,binary,stochastic_gradient_descent,packet,Joint activity,-0.00015786125852548238,-0.00027279919251406795,6,-4.546653208567799e-05
+E4 samsung diff,binary,stochastic_gradient_descent,packet,PDU role,0.22695527419107725,0.39220018967567377,6,0.06536669827927896
+E4 samsung diff,binary,stochastic_gradient_descent,packet,Payload dynamics,0.0096666805956013,0.016704938788675388,3,0.005568312929558463
+E4 samsung diff,binary,stochastic_gradient_descent,packet,Payload shape,0.0219566438696438,0.037943158276486866,3,0.012647719425495621
+E4 samsung diff,binary,stochastic_gradient_descent,packet,Shape and session span,0.30666035221632565,0.5299381066773216,9,0.05888201185303573
+E4 samsung diff,binary,stochastic_gradient_descent,packet,Timing,-0.0006611600945307506,-0.0011425472062950694,5,-0.00022850944125901387
+E4 samsung diff,multi,multi_layer_perceptron,grouped,Burst microstructure,0.2778376191559836,0.21049933487405514,4,0.052624833718513786
+E4 samsung diff,multi,multi_layer_perceptron,grouped,Channel and PHY,0.0031535563478217003,0.0023892427372538046,5,0.00047784854745076095
+E4 samsung diff,multi,multi_layer_perceptron,grouped,Joint activity,0.008172140888518,0.006191494970176581,6,0.0010319158283627636
+E4 samsung diff,multi,multi_layer_perceptron,grouped,PDU role,0.29068244456244163,0.22023101632470418,6,0.0367051693874507
+E4 samsung diff,multi,multi_layer_perceptron,grouped,Payload dynamics,0.010700649826797099,0.008107180295107465,3,0.0027023934317024884
+E4 samsung diff,multi,multi_layer_perceptron,grouped,Payload shape,0.036144529570912,0.027384338582821955,3,0.009128112860940651
+E4 samsung diff,multi,multi_layer_perceptron,grouped,Shape and session span,0.6426468431565906,0.4868913484585631,9,0.05409903871761812
+E4 samsung diff,multi,multi_layer_perceptron,grouped,Timing,0.0505600647298287,0.03830604375731784,5,0.007661208751463568
+E4 samsung diff,multi,multi_layer_perceptron,packet,Burst microstructure,0.27371842194457213,0.20492360014710603,4,0.05123090003677651
+E4 samsung diff,multi,multi_layer_perceptron,packet,Channel and PHY,0.00388710134228496,0.0029101395351423774,5,0.0005820279070284755
+E4 samsung diff,multi,multi_layer_perceptron,packet,Joint activity,0.0142799437271042,0.010690904388776762,6,0.0017818173981294604
+E4 samsung diff,multi,multi_layer_perceptron,packet,PDU role,0.25230500652338433,0.18889211001801287,6,0.03148201833633548
+E4 samsung diff,multi,multi_layer_perceptron,packet,Payload dynamics,0.007820632466489199,0.005855039456514332,3,0.0019516798188381106
+E4 samsung diff,multi,multi_layer_perceptron,packet,Payload shape,0.0469637244113865,0.03516013067124397,3,0.011720043557081323
+E4 samsung diff,multi,multi_layer_perceptron,packet,Shape and session span,0.6837565407955277,0.5119050846797769,9,0.056878342742197434
+E4 samsung diff,multi,multi_layer_perceptron,packet,Timing,0.052978238361214194,0.039662991103426595,5,0.00793259822068532
+E4 samsung diff,multi,random_forest,grouped,Burst microstructure,0.0896907647482998,0.08969076474829997,4,0.022422691187074992
+E4 samsung diff,multi,random_forest,grouped,Channel and PHY,0.00013865337597699365,0.00013865337597699393,5,2.7730675195398785e-05
+E4 samsung diff,multi,random_forest,grouped,Joint activity,0.0003576558809842311,0.00035765588098423176,6,5.960931349737196e-05
+E4 samsung diff,multi,random_forest,grouped,PDU role,0.08905290674895021,0.08905290674895038,6,0.014842151124825063
+E4 samsung diff,multi,random_forest,grouped,Payload dynamics,0.0070635215619986,0.007063521561998613,3,0.002354507187332871
+E4 samsung diff,multi,random_forest,grouped,Payload shape,0.09290114605106581,0.09290114605106599,3,0.03096704868368866
+E4 samsung diff,multi,random_forest,grouped,Shape and session span,0.25748092053445,0.2574809205344505,9,0.028608991170494497
+E4 samsung diff,multi,random_forest,grouped,Timing,0.4633144310982725,0.46331443109827336,5,0.09266288621965467
+E4 samsung diff,multi,random_forest,packet,Burst microstructure,0.0901434396232133,0.09014343962321343,4,0.022535859905803358
+E4 samsung diff,multi,random_forest,packet,Channel and PHY,0.00022600739506152,0.0002260073950615203,5,4.520147901230406e-05
+E4 samsung diff,multi,random_forest,packet,Joint activity,0.0002640805060071153,0.00026408050600711564,6,4.401341766785261e-05
+E4 samsung diff,multi,random_forest,packet,PDU role,0.0911555995169169,0.09115559951691703,6,0.01519259991948617
+E4 samsung diff,multi,random_forest,packet,Payload dynamics,0.0068095460750343,0.006809546075034308,3,0.002269848691678103
+E4 samsung diff,multi,random_forest,packet,Payload shape,0.09613705766082631,0.09613705766082643,3,0.03204568588694214
+E4 samsung diff,multi,random_forest,packet,Shape and session span,0.2740779690645686,0.274077969064569,9,0.030453107673841
+E4 samsung diff,multi,random_forest,packet,Timing,0.4411863001583705,0.4411863001583711,5,0.08823726003167423
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.015970062454170698,0.037632422512720747,4,0.009408105628180187
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,Channel and PHY,-0.0001122657968595453,-0.00026454711202725077,5,-5.2909422405450154e-05
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,Joint activity,0.00014159650054359487,0.0003336630241785715,6,5.561050402976192e-05
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,PDU role,0.12545045386735443,0.2956159061930243,6,0.049269317698837384
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.006009760044501702,0.014161612069068125,3,0.004720537356356041
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,Payload shape,0.0123947508154441,0.029207431152209865,3,0.009735810384069956
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,Shape and session span,0.2634139927684644,0.620718090494179,9,0.06896867672157544
+E4 samsung diff,multi,stochastic_gradient_descent,grouped,Timing,0.0009891526966546453,0.0023308745546191233,5,0.0004661749109238247
+E4 samsung diff,multi,stochastic_gradient_descent,packet,Burst microstructure,0.015054392489518332,0.03168293612405809,4,0.007920734031014523
+E4 samsung diff,multi,stochastic_gradient_descent,packet,Channel and PHY,4.178680372730615e-05,8.794301292746172e-05,5,1.7588602585492343e-05
+E4 samsung diff,multi,stochastic_gradient_descent,packet,Joint activity,2.8786464789876124e-05,6.058296446104372e-05,6,1.0097160743507287e-05
+E4 samsung diff,multi,stochastic_gradient_descent,packet,PDU role,0.15917429275834652,0.3349925248439016,6,0.0558320874739836
+E4 samsung diff,multi,stochastic_gradient_descent,packet,Payload dynamics,0.010616633933670223,0.022343388151144408,3,0.007447796050381469
+E4 samsung diff,multi,stochastic_gradient_descent,packet,Payload shape,0.0217746391245198,0.045826126891995896,3,0.015275375630665299
+E4 samsung diff,multi,stochastic_gradient_descent,packet,Shape and session span,0.2681069185018033,0.5642482338111581,9,0.06269424820123978
+E4 samsung diff,multi,stochastic_gradient_descent,packet,Timing,0.0003602951076936905,0.0007582642003533322,5,0.00015165284007066644
+E5 mixed same,binary,multi_layer_perceptron,grouped,Burst microstructure,0.0869207253526018,0.1557189578075748,4,0.0389297394518937
+E5 mixed same,binary,multi_layer_perceptron,grouped,Channel and PHY,-0.0041982213576043405,-0.00752113666561897,5,-0.001504227333123794
+E5 mixed same,binary,multi_layer_perceptron,grouped,Joint activity,0.0049155839644268,0.00880629572350038,6,0.00146771595391673
+E5 mixed same,binary,multi_layer_perceptron,grouped,PDU role,0.1255106649065516,0.22485304688496768,6,0.03747550781416128
+E5 mixed same,binary,multi_layer_perceptron,grouped,Payload dynamics,0.0056155770166052,0.010060337128649571,3,0.003353445709549857
+E5 mixed same,binary,multi_layer_perceptron,grouped,Payload shape,0.005040644757868199,0.009030342823179813,3,0.003010114274393271
+E5 mixed same,binary,multi_layer_perceptron,grouped,Shape and session span,0.2906551796011947,0.5207103537765948,9,0.0578567059751772
+E5 mixed same,binary,multi_layer_perceptron,grouped,Timing,0.0395313694156879,0.07082066585553287,5,0.014164133171106574
+E5 mixed same,binary,multi_layer_perceptron,packet,Burst microstructure,0.1211432928180713,0.13542447126915225,4,0.03385611781728806
+E5 mixed same,binary,multi_layer_perceptron,packet,Channel and PHY,0.0048795623997093,0.005454797724524889,5,0.0010909595449049778
+E5 mixed same,binary,multi_layer_perceptron,packet,Joint activity,0.0037447804462883002,0.004186240114170004,6,0.0006977066856950006
+E5 mixed same,binary,multi_layer_perceptron,packet,PDU role,0.1788416358591095,0.1999246793918851,6,0.03332077989864752
+E5 mixed same,binary,multi_layer_perceptron,packet,Payload dynamics,0.0067359947516333,0.007530078690214089,3,0.002510026230071363
+E5 mixed same,binary,multi_layer_perceptron,packet,Payload shape,0.0705302445987037,0.07884481972607073,3,0.02628160657535691
+E5 mixed same,binary,multi_layer_perceptron,packet,Shape and session span,0.4621895972410614,0.5166755862123649,9,0.05740839846804054
+E5 mixed same,binary,multi_layer_perceptron,packet,Timing,0.0464799595733928,0.051959326871617924,5,0.010391865374323584
+E5 mixed same,binary,random_forest,grouped,Burst microstructure,0.0758542262586629,0.07585422625866298,4,0.018963556564665744
+E5 mixed same,binary,random_forest,grouped,Channel and PHY,0.000780374328051228,0.0007803743280512289,5,0.00015607486561024578
+E5 mixed same,binary,random_forest,grouped,Joint activity,0.0048159591078342,0.004815959107834205,6,0.0008026598513057008
+E5 mixed same,binary,random_forest,grouped,PDU role,0.11360178559265291,0.11360178559265303,6,0.018933630932108838
+E5 mixed same,binary,random_forest,grouped,Payload dynamics,0.0059669498148615,0.005966949814861507,3,0.0019889832716205023
+E5 mixed same,binary,random_forest,grouped,Payload shape,0.0423866870964516,0.04238668709645165,3,0.014128895698817217
+E5 mixed same,binary,random_forest,grouped,Shape and session span,0.3115830358177995,0.31158303581779984,9,0.03462033731308887
+E5 mixed same,binary,random_forest,grouped,Timing,0.445010981983685,0.4450109819836855,5,0.0890021963967371
+E5 mixed same,binary,random_forest,packet,Burst microstructure,0.07882912249337601,0.07882912249337615,4,0.019707280623344037
+E5 mixed same,binary,random_forest,packet,Channel and PHY,0.00010932661344337845,0.00010932661344337864,5,2.186532268867573e-05
+E5 mixed same,binary,random_forest,packet,Joint activity,0.0043015369272765,0.004301536927276508,6,0.0007169228212127514
+E5 mixed same,binary,random_forest,packet,PDU role,0.1242222590262085,0.12422225902620872,6,0.020703709837701454
+E5 mixed same,binary,random_forest,packet,Payload dynamics,0.0032563744926767,0.0032563744926767057,3,0.0010854581642255686
+E5 mixed same,binary,random_forest,packet,Payload shape,0.0244176898124949,0.024417689812494946,3,0.008139229937498315
+E5 mixed same,binary,random_forest,packet,Shape and session span,0.3149037576558542,0.31490375765585477,9,0.03498930640620609
+E5 mixed same,binary,random_forest,packet,Timing,0.449959932978668,0.44995993297866876,5,0.08999198659573375
+E5 mixed same,binary,stochastic_gradient_descent,grouped,Burst microstructure,-3.994997568264047e-05,-0.0001048944670449395,4,-2.6223616761234874e-05
+E5 mixed same,binary,stochastic_gradient_descent,grouped,Channel and PHY,5.210866393379199e-06,1.3681887005838862e-05,5,2.7363774011677725e-06
+E5 mixed same,binary,stochastic_gradient_descent,grouped,Joint activity,1.0421732786758398e-05,2.7363774011677724e-05,6,4.560629001946287e-06
+E5 mixed same,binary,stochastic_gradient_descent,grouped,PDU role,0.0907750295282427,0.23834303227101056,6,0.039723838711835095
 E5 mixed same,binary,stochastic_gradient_descent,grouped,Payload dynamics,0.0,0.0,3,0.0
-E5 mixed same,binary,stochastic_gradient_descent,grouped,Payload shape,0.1304349336483012,0.3424977423444955,3,0.11416591411483183
-E5 mixed same,binary,stochastic_gradient_descent,grouped,Shape and session span,0.1596435767386924,0.4191941766170745,9,0.046577130735230496
-E5 mixed same,binary,stochastic_gradient_descent,grouped,Timing,-1.3895643715722272e-05,-3.648736169016589e-05,5,-7.297472338033178e-06
-E5 mixed same,binary,stochastic_gradient_descent,packet,Burst microstructure,0.002164951195510323,0.004501780802725009,4,0.0011254452006812523
-E5 mixed same,binary,stochastic_gradient_descent,packet,Channel and PHY,7.624316249539299e-05,0.00015853937306882214,5,3.170787461376443e-05
-E5 mixed same,binary,stochastic_gradient_descent,packet,Joint activity,-6.560458168245465e-05,-0.00013641760008324902,7,-1.9488228583321288e-05
-E5 mixed same,binary,stochastic_gradient_descent,packet,PDU role,0.12772502814791112,0.26559031951214074,6,0.044265053252023456
-E5 mixed same,binary,stochastic_gradient_descent,packet,Payload dynamics,3.546193604408998e-06,7.37392432872444e-06,3,2.45797477624148e-06
-E5 mixed same,binary,stochastic_gradient_descent,packet,Payload shape,0.1729319042173106,0.3595931068555383,3,0.1198643689518461
-E5 mixed same,binary,stochastic_gradient_descent,packet,Shape and session span,0.1780029610716594,0.37013781864570555,9,0.04112642429396728
-E5 mixed same,binary,stochastic_gradient_descent,packet,Timing,5.3192904065024745e-06,1.1060886492855801e-05,5,2.2121772985711604e-06
-E5 mixed same,multi,multi_layer_perceptron,grouped,Burst microstructure,0.0730146599041198,0.07606577311640576,4,0.01901644327910144
-E5 mixed same,multi,multi_layer_perceptron,grouped,Channel and PHY,-0.00041339540054196407,-0.0004306702350772224,5,-8.613404701544449e-05
-E5 mixed same,multi,multi_layer_perceptron,grouped,Joint activity,0.0059073855346345,0.0061542414684765375,7,0.0008791773526395054
-E5 mixed same,multi,multi_layer_perceptron,grouped,PDU role,0.2209181546585141,0.23014981171748772,6,0.03835830195291462
-E5 mixed same,multi,multi_layer_perceptron,grouped,Payload dynamics,0.020489126658792302,0.021345319718363263,3,0.007115106572787754
-E5 mixed same,multi,multi_layer_perceptron,grouped,Payload shape,0.0224866254429236,0.023426289341635514,3,0.0078087631138785045
-E5 mixed same,multi,multi_layer_perceptron,grouped,Shape and session span,0.5713576043910227,0.5952333128855457,9,0.06613703476506064
-E5 mixed same,multi,multi_layer_perceptron,grouped,Timing,0.045714930869172,0.04762525175208553,5,0.009525050350417107
-E5 mixed same,multi,multi_layer_perceptron,packet,Burst microstructure,0.11394629289786089,0.10058380679594944,4,0.02514595169898736
-E5 mixed same,multi,multi_layer_perceptron,packet,Channel and PHY,0.0050426873055134,0.004451331173404665,5,0.000890266234680933
-E5 mixed same,multi,multi_layer_perceptron,packet,Joint activity,0.0059398742874368,0.0052433050038347235,7,0.0007490435719763891
-E5 mixed same,multi,multi_layer_perceptron,packet,PDU role,0.257035204837008,0.2268926765898169,6,0.03781544609830282
-E5 mixed same,multi,multi_layer_perceptron,packet,Payload dynamics,0.0188373804267845,0.016628320107683486,3,0.005542773369227829
-E5 mixed same,multi,multi_layer_perceptron,packet,Payload shape,0.0911088060852682,0.08042447293045965,3,0.02680815764348655
-E5 mixed same,multi,multi_layer_perceptron,packet,Shape and session span,0.5968403414984441,0.526848851950979,9,0.05853876132788655
-E5 mixed same,multi,multi_layer_perceptron,packet,Timing,0.044098690568011585,0.038927235447872174,5,0.007785447089574435
-E5 mixed same,multi,random_forest,grouped,Burst microstructure,0.0625787004041829,0.062578700404183,4,0.01564467510104575
-E5 mixed same,multi,random_forest,grouped,Channel and PHY,0.0005143231631546044,0.0005143231631546052,5,0.00010286463263092103
-E5 mixed same,multi,random_forest,grouped,Joint activity,0.0026440367401631784,0.0026440367401631823,7,0.00037771953430902605
-E5 mixed same,multi,random_forest,grouped,PDU role,0.0944749900921887,0.09447499009218885,6,0.015745831682031475
-E5 mixed same,multi,random_forest,grouped,Payload dynamics,0.0027749165481733644,0.0027749165481733688,3,0.0009249721827244563
-E5 mixed same,multi,random_forest,grouped,Payload shape,0.084795815605029,0.08479581560502912,3,0.02826527186834304
-E5 mixed same,multi,random_forest,grouped,Shape and session span,0.3405096127737506,0.34050961277375114,9,0.037834401419305684
-E5 mixed same,multi,random_forest,grouped,Timing,0.4117076046733561,0.41170760467335676,5,0.08234152093467136
-E5 mixed same,multi,random_forest,packet,Burst microstructure,0.0618259505011172,0.0618259505011173,4,0.015456487625279325
-E5 mixed same,multi,random_forest,packet,Channel and PHY,0.0004186342021028357,0.00041863420210283634,5,8.372684042056726e-05
-E5 mixed same,multi,random_forest,packet,Joint activity,0.002214526364325094,0.0022145263643250975,7,0.00031636090918929965
-E5 mixed same,multi,random_forest,packet,PDU role,0.0943600919181109,0.09436009191811105,6,0.015726681986351843
-E5 mixed same,multi,random_forest,packet,Payload dynamics,0.003608496758805554,0.0036084967588055597,3,0.0012028322529351865
-E5 mixed same,multi,random_forest,packet,Payload shape,0.094898249078676,0.09489824907867615,3,0.03163274969289205
-E5 mixed same,multi,random_forest,packet,Shape and session span,0.2902280924090612,0.29022809240906167,9,0.032247565823229074
-E5 mixed same,multi,random_forest,packet,Timing,0.4524459587677997,0.4524459587678004,5,0.09048919175356009
-E5 mixed same,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0165306051552837,0.02526245935363976,4,0.00631561483840994
-E5 mixed same,multi,stochastic_gradient_descent,grouped,Channel and PHY,0.00011116514972557834,0.00016988519477074791,5,3.397703895414958e-05
-E5 mixed same,multi,stochastic_gradient_descent,grouped,Joint activity,0.00027270200792066656,0.0004167496184221548,7,5.9535659774593545e-05
-E5 mixed same,multi,stochastic_gradient_descent,grouped,PDU role,0.2573004238171333,0.3932125555776763,6,0.06553542592961271
-E5 mixed same,multi,stochastic_gradient_descent,grouped,Payload dynamics,-0.0004516084207600386,-0.0006901586037559749,3,-0.0002300528679186583
-E5 mixed same,multi,stochastic_gradient_descent,grouped,Payload shape,0.176064753699715,0.2690662950428031,3,0.0896887650142677
-E5 mixed same,multi,stochastic_gradient_descent,grouped,Shape and session span,0.1929427499478911,0.2948596456301014,9,0.03276218284778905
-E5 mixed same,multi,stochastic_gradient_descent,grouped,Timing,0.011132147571736178,0.017012409582586655,5,0.003402481916517331
-E5 mixed same,multi,stochastic_gradient_descent,packet,Burst microstructure,0.05084709699726027,0.07406536926792075,4,0.018516342316980187
-E5 mixed same,multi,stochastic_gradient_descent,packet,Channel and PHY,-0.0006259031711836,-0.0009117088730193147,5,-0.00018234177460386294
-E5 mixed same,multi,stochastic_gradient_descent,packet,Joint activity,-0.0006560458168213534,-0.0009556155326265009,7,-0.0001365165046609287
-E5 mixed same,multi,stochastic_gradient_descent,packet,PDU role,0.2913393086695565,0.42437336157134226,6,0.0707288935952237
-E5 mixed same,multi,stochastic_gradient_descent,packet,Payload dynamics,-0.00034043458602626064,-0.0004958869790927361,3,-0.0001652956596975787
-E5 mixed same,multi,stochastic_gradient_descent,packet,Payload shape,0.1404079895741906,0.2045223859395381,3,0.06817412864651269
-E5 mixed same,multi,stochastic_gradient_descent,packet,Shape and session span,0.1909288367598425,0.2781125301858285,9,0.03090139224286983
-E5 mixed same,multi,stochastic_gradient_descent,packet,Timing,0.012993253366667424,0.01892635303537054,5,0.003785270607074108
-E6 mixed diff,binary,multi_layer_perceptron,grouped,Burst microstructure,0.2068977916279625,0.36779405067235604,4,0.09194851266808901
-E6 mixed diff,binary,multi_layer_perceptron,grouped,Channel and PHY,-0.0073127977706528005,-0.012999672411451032,5,-0.0025999344822902064
-E6 mixed diff,binary,multi_layer_perceptron,grouped,Joint activity,-0.002392652743235762,-0.004253324491106225,7,-0.0006076177844437465
-E6 mixed diff,binary,multi_layer_perceptron,grouped,PDU role,0.0933464177628619,0.16593824822689357,6,0.02765637470448226
-E6 mixed diff,binary,multi_layer_perceptron,grouped,Payload dynamics,0.005531417613040501,0.009832983106551561,3,0.003277661035517187
-E6 mixed diff,binary,multi_layer_perceptron,grouped,Payload shape,0.0039837593264014995,0.007081771961083416,3,0.002360590653694472
-E6 mixed diff,binary,multi_layer_perceptron,grouped,Shape and session span,0.23881431096994543,0.4245307893286037,9,0.04717008770317819
-E6 mixed diff,binary,multi_layer_perceptron,grouped,Timing,0.0139633835735471,0.024822156704511853,5,0.004964431340902371
-E6 mixed diff,binary,multi_layer_perceptron,packet,Burst microstructure,0.2130376582533667,0.27865816098355406,4,0.06966454024588851
-E6 mixed diff,binary,multi_layer_perceptron,packet,Channel and PHY,0.0010257237319571,0.0013416702528921852,5,0.000268334050578437
-E6 mixed diff,binary,multi_layer_perceptron,packet,Joint activity,0.0067994516571244,0.008893839286467661,7,0.00127054846949538
-E6 mixed diff,binary,multi_layer_perceptron,packet,PDU role,0.1136424481896621,0.14864693820722472,6,0.02477448970120412
-E6 mixed diff,binary,multi_layer_perceptron,packet,Payload dynamics,0.0172776389000887,0.022599549401311286,3,0.0075331831337704285
-E6 mixed diff,binary,multi_layer_perceptron,packet,Payload shape,0.0574889121845013,0.07519682049464604,3,0.02506560683154868
-E6 mixed diff,binary,multi_layer_perceptron,packet,Shape and session span,0.3256189017014757,0.4259170189605853,9,0.047324113217842814
-E6 mixed diff,binary,multi_layer_perceptron,packet,Timing,0.029621804693169898,0.03874600241331881,5,0.007749200482663763
-E6 mixed diff,binary,random_forest,grouped,Burst microstructure,0.1513956772270365,0.15139567722703673,4,0.03784891930675918
-E6 mixed diff,binary,random_forest,grouped,Channel and PHY,0.0006897919637652837,0.0006897919637652847,5,0.00013795839275305695
-E6 mixed diff,binary,random_forest,grouped,Joint activity,0.0015669925170987,0.0015669925170987023,7,0.0002238560738712432
-E6 mixed diff,binary,random_forest,grouped,PDU role,0.0676286824021983,0.06762868240219841,6,0.011271447067033069
-E6 mixed diff,binary,random_forest,grouped,Payload dynamics,0.010356615962290799,0.010356615962290814,3,0.0034522053207636048
-E6 mixed diff,binary,random_forest,grouped,Payload shape,0.0354951513669184,0.035495151366918457,3,0.011831717122306152
-E6 mixed diff,binary,random_forest,grouped,Shape and session span,0.2798171173692973,0.27981711736929776,9,0.031090790818810863
-E6 mixed diff,binary,random_forest,grouped,Timing,0.4530499711913931,0.45304997119139384,5,0.09060999423827877
-E6 mixed diff,binary,random_forest,packet,Burst microstructure,0.1437721153286696,0.14377211532866982,4,0.035943028832167455
-E6 mixed diff,binary,random_forest,packet,Channel and PHY,0.0007088678931646729,0.000708867893164674,5,0.0001417735786329348
-E6 mixed diff,binary,random_forest,packet,Joint activity,0.001225761691515599,0.001225761691515601,7,0.00017510881307365728
-E6 mixed diff,binary,random_forest,packet,PDU role,0.0732690288940368,0.07326902889403691,6,0.012211504815672819
-E6 mixed diff,binary,random_forest,packet,Payload dynamics,0.0069957884940379,0.0069957884940379115,3,0.002331929498012637
-E6 mixed diff,binary,random_forest,packet,Payload shape,0.033746775271446997,0.03374677527144705,3,0.01124892509048235
-E6 mixed diff,binary,random_forest,packet,Shape and session span,0.2753306800111583,0.27533068001115873,9,0.030592297779017636
-E6 mixed diff,binary,random_forest,packet,Timing,0.4649509824159686,0.4649509824159693,5,0.09299019648319387
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,Burst microstructure,0.0679471428999491,0.11508206372245527,4,0.02877051593061382
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,Channel and PHY,-7.640907320294321e-05,-0.00012941403355639028,5,-2.5882806711278057e-05
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,Joint activity,-0.0013663740149221413,-0.0023142274235947997,7,-0.0003306039176564
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,PDU role,0.2281110478530547,0.38635164076694306,6,0.06439194012782384
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,Payload dynamics,-0.000910916009948054,-0.0015428182823964652,3,-0.0005142727607988217
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,Payload shape,0.14922392353099792,0.2527405324753097,3,0.08424684415843657
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,Shape and session span,0.1449435172145147,0.24549080906608758,9,0.02727675656289862
-E6 mixed diff,binary,stochastic_gradient_descent,grouped,Timing,0.0001977646600544375,0.00033495396920437,5,6.6990793840874e-05
-E6 mixed diff,binary,stochastic_gradient_descent,packet,Burst microstructure,0.0798451737763086,0.12802523887718037,4,0.03200630971929509
-E6 mixed diff,binary,stochastic_gradient_descent,packet,Channel and PHY,-3.225546326899309e-05,-5.1719010615169494e-05,5,-1.0343802123033898e-05
-E6 mixed diff,binary,stochastic_gradient_descent,packet,Joint activity,-0.0022594952019996998,-0.0036229166936034203,7,-0.0005175595276576315
-E6 mixed diff,binary,stochastic_gradient_descent,packet,PDU role,0.2577501814369811,0.41328144192601535,6,0.06888024032100255
-E6 mixed diff,binary,stochastic_gradient_descent,packet,Payload dynamics,0.0002241754697202368,0.0003594471237766062,3,0.0001198157079255354
-E6 mixed diff,binary,stochastic_gradient_descent,packet,Payload shape,0.1476800258043706,0.236792904151743,3,0.078930968050581
-E6 mixed diff,binary,stochastic_gradient_descent,packet,Shape and session span,0.138103378759778,0.2214375299000534,9,0.024604169988894822
-E6 mixed diff,binary,stochastic_gradient_descent,packet,Timing,6.45109265385004e-05,0.00010343802123116351,5,2.06876042462327e-05
-E6 mixed diff,multi,multi_layer_perceptron,grouped,Burst microstructure,0.2388083181014591,0.32216109368431295,4,0.08054027342107824
-E6 mixed diff,multi,multi_layer_perceptron,grouped,Channel and PHY,-0.0005288706439338,-0.0007134657051386806,5,-0.00014269314102773612
-E6 mixed diff,multi,multi_layer_perceptron,grouped,Joint activity,0.0008360051538667,0.0011278013129383236,7,0.00016111447327690336
-E6 mixed diff,multi,multi_layer_perceptron,grouped,PDU role,0.0653522308452939,0.08816253274261864,6,0.014693755457103106
-E6 mixed diff,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0216642195787012,0.02922581896969878,3,0.00974193965656626
-E6 mixed diff,multi,multi_layer_perceptron,grouped,Payload shape,0.005089443562161,0.006865844193642246,3,0.002288614731214082
-E6 mixed diff,multi,multi_layer_perceptron,grouped,Shape and session span,0.39749647918976383,0.5362371859133982,9,0.059581909545933134
-E6 mixed diff,multi,multi_layer_perceptron,grouped,Timing,0.0120231924010426,0.016219723183390815,5,0.003243944636678163
-E6 mixed diff,multi,multi_layer_perceptron,packet,Burst microstructure,0.2359987097814692,0.26545739522277945,4,0.06636434880569486
-E6 mixed diff,multi,multi_layer_perceptron,packet,Channel and PHY,0.0008354164986693,0.0009396978816885903,5,0.00018793957633771806
-E6 mixed diff,multi,multi_layer_perceptron,packet,Joint activity,0.0033706959116198,0.0037914451210992284,7,0.0005416350172998898
-E6 mixed diff,multi,multi_layer_perceptron,packet,PDU role,0.1116393839206514,0.12557483931710448,6,0.02092913988618408
-E6 mixed diff,multi,multi_layer_perceptron,packet,Payload dynamics,0.0286251108781549,0.03219825811215053,3,0.010732752704050177
-E6 mixed diff,multi,multi_layer_perceptron,packet,Payload shape,0.0279848399322635,0.031478064947999165,3,0.010492688315999721
-E6 mixed diff,multi,multi_layer_perceptron,packet,Shape and session span,0.4589549229900811,0.5162442561420507,9,0.057360472904672305
-E6 mixed diff,multi,multi_layer_perceptron,packet,Timing,0.0216176114829448,0.02431604325512787,5,0.004863208651025574
-E6 mixed diff,multi,random_forest,grouped,Burst microstructure,0.1245485031951944,0.1245485031951946,4,0.03113712579879865
-E6 mixed diff,multi,random_forest,grouped,Channel and PHY,0.0007364512754809,0.0007364512754809012,5,0.00014729025509618024
-E6 mixed diff,multi,random_forest,grouped,Joint activity,0.0014626000112328147,0.001462600011232817,7,0.0002089428587475453
-E6 mixed diff,multi,random_forest,grouped,PDU role,0.0562585132017818,0.0562585132017819,6,0.00937641886696365
-E6 mixed diff,multi,random_forest,grouped,Payload dynamics,0.008518023963533001,0.008518023963533015,3,0.0028393413211776717
-E6 mixed diff,multi,random_forest,grouped,Payload shape,0.0844129640419648,0.08441296404196494,3,0.02813765468065498
-E6 mixed diff,multi,random_forest,grouped,Shape and session span,0.2815123025516389,0.28151230255163934,9,0.03127914472795992
-E6 mixed diff,multi,random_forest,grouped,Timing,0.44255064175917175,0.44255064175917247,5,0.0885101283518345
-E6 mixed diff,multi,random_forest,packet,Burst microstructure,0.1276138957949148,0.12761389579491497,4,0.03190347394872874
-E6 mixed diff,multi,random_forest,packet,Channel and PHY,0.0005599290064159904,0.0005599290064159911,5,0.00011198580128319823
-E6 mixed diff,multi,random_forest,packet,Joint activity,0.0009389028682806613,0.0009389028682806626,7,0.0001341289811829518
-E6 mixed diff,multi,random_forest,packet,PDU role,0.047376644509764504,0.047376644509764566,6,0.007896107418294095
-E6 mixed diff,multi,random_forest,packet,Payload dynamics,0.0041993366477224995,0.004199336647722505,3,0.0013997788825741682
-E6 mixed diff,multi,random_forest,packet,Payload shape,0.0906687801749649,0.09066878017496502,3,0.03022292672498834
-E6 mixed diff,multi,random_forest,packet,Shape and session span,0.312059213042223,0.3120592130422234,9,0.034673245893580375
-E6 mixed diff,multi,random_forest,packet,Timing,0.41658329795571225,0.4165832979557128,5,0.08331665959114257
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.13815959008779521,0.209541814744458,4,0.0523854536861145
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,Channel and PHY,0.0011281574925837,0.0017110369838483528,5,0.0003422073967696706
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,Joint activity,-0.005929943367393001,-0.00899373755919357,7,-0.0012848196513133672
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,PDU role,0.1500059928684863,0.22750883922160345,6,0.037918139870267244
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.0020076109429776,0.0030448732514697934,3,0.0010149577504899312
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,Payload shape,0.1440206154675934,0.21843102680397414,3,0.07281034226799138
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,Shape and session span,0.2095810984927931,0.3178643168122451,9,0.035318257423582786
-E6 mixed diff,multi,stochastic_gradient_descent,grouped,Timing,0.014438318401102357,0.0218980921824011,5,0.00437961843648022
-E6 mixed diff,multi,stochastic_gradient_descent,packet,Burst microstructure,0.1609483106201113,0.22812026397178317,4,0.05703006599294579
-E6 mixed diff,multi,stochastic_gradient_descent,packet,Channel and PHY,-0.00031449076687340875,-0.00044574383216226213,5,-8.914876643245242e-05
-E6 mixed diff,multi,stochastic_gradient_descent,packet,Joint activity,-0.0016240625755984317,-0.002301866866603288,7,-0.0003288381238004697
-E6 mixed diff,multi,stochastic_gradient_descent,packet,PDU role,0.1937682444964117,0.2746376331231099,6,0.04577293885385165
-E6 mixed diff,multi,stochastic_gradient_descent,packet,Payload dynamics,0.0017611482944924,0.0024961654601105263,3,0.0008320551533701754
-E6 mixed diff,multi,stochastic_gradient_descent,packet,Payload shape,0.12102088541246679,0.17152908421358212,3,0.05717636140452737
-E6 mixed diff,multi,stochastic_gradient_descent,packet,Shape and session span,0.2139150068542861,0.30319266877118717,9,0.03368807430790968
-E6 mixed diff,multi,stochastic_gradient_descent,packet,Timing,0.014127892911862002,0.020024184460227145,5,0.004004836892045429
+E5 mixed same,binary,stochastic_gradient_descent,grouped,Payload shape,0.1304297227819078,0.34246219238557396,3,0.11415406412852465
+E5 mixed same,binary,stochastic_gradient_descent,grouped,Shape and session span,0.15963836587229896,0.41915372968239806,9,0.04657263663137756
+E5 mixed same,binary,stochastic_gradient_descent,grouped,Timing,-1.3895643715722272e-05,-3.6485032015686896e-05,5,-7.297006403137379e-06
+E5 mixed same,binary,stochastic_gradient_descent,packet,Burst microstructure,0.002072750161795202,0.004277554365923248,4,0.001069388591480812
+E5 mixed same,binary,stochastic_gradient_descent,packet,Channel and PHY,0.0009415144019788,0.0019430122911079314,5,0.00038860245822158626
+E5 mixed same,binary,stochastic_gradient_descent,packet,Joint activity,-6.737767848421505e-05,-0.000139047960568633,6,-2.3174660094772166e-05
+E5 mixed same,binary,stochastic_gradient_descent,packet,PDU role,0.1306116297419257,0.2695444715628622,6,0.04492407859381037
+E5 mixed same,binary,stochastic_gradient_descent,packet,Payload dynamics,1.7730968022267036e-06,3.6591568570909956e-06,3,1.2197189523636652e-06
+E5 mixed same,binary,stochastic_gradient_descent,packet,Payload shape,0.1729602737661463,0.3569397739372893,3,0.11897992464576311
+E5 mixed same,binary,stochastic_gradient_descent,packet,Shape and session span,0.17797636461962651,0.3672915286859602,9,0.040810169853995576
+E5 mixed same,binary,stochastic_gradient_descent,packet,Timing,-1.773096802093476e-06,-3.6591568568160525e-06,5,-7.318313713632105e-07
+E5 mixed same,multi,multi_layer_perceptron,grouped,Burst microstructure,0.0806833182797193,0.09924133820164464,4,0.02481033455041116
+E5 mixed same,multi,multi_layer_perceptron,grouped,Channel and PHY,-0.0013374557076354793,-0.0016450847218629583,5,-0.00032901694437259164
+E5 mixed same,multi,multi_layer_perceptron,grouped,Joint activity,0.005863961648023505,0.007212735092221083,6,0.0012021225153701805
+E5 mixed same,multi,multi_layer_perceptron,grouped,PDU role,0.1953050093795596,0.2402272353389837,6,0.04003787255649729
+E5 mixed same,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0149239213506566,0.018356581727595373,3,0.006118860575865124
+E5 mixed same,multi,multi_layer_perceptron,grouped,Payload shape,0.035195928576391394,0.04329136586897873,3,0.014430455289659576
+E5 mixed same,multi,multi_layer_perceptron,grouped,Shape and session span,0.4388174807197942,0.5397501607696431,9,0.0599722400855159
+E5 mixed same,multi,multi_layer_perceptron,grouped,Timing,0.0422114916973527,0.05192058300093342,5,0.010384116600186684
+E5 mixed same,multi,multi_layer_perceptron,packet,Burst microstructure,0.1223117636107342,0.10637900856651582,4,0.026594752141628954
+E5 mixed same,multi,multi_layer_perceptron,packet,Channel and PHY,0.0076810553472166,0.006680494405934043,5,0.0013360988811868086
+E5 mixed same,multi,multi_layer_perceptron,packet,Joint activity,0.0067750028812822,0.005892467480395626,6,0.000982077913399271
+E5 mixed same,multi,multi_layer_perceptron,packet,PDU role,0.2710710391233807,0.2357603842980624,6,0.0392933973830104
+E5 mixed same,multi,multi_layer_perceptron,packet,Payload dynamics,0.0125854411021569,0.010946017842409988,3,0.0036486726141366625
+E5 mixed same,multi,multi_layer_perceptron,packet,Payload shape,0.0891938615388706,0.0775751594173844,3,0.025858386472461466
+E5 mixed same,multi,multi_layer_perceptron,packet,Shape and session span,0.5928366889190311,0.5156117232498788,9,0.057290191472208755
+E5 mixed same,multi,multi_layer_perceptron,packet,Timing,0.0473186343608428,0.04115474473941902,5,0.008230948947883805
+E5 mixed same,multi,random_forest,grouped,Burst microstructure,0.0546005040517588,0.05460050405175888,4,0.01365012601293972
+E5 mixed same,multi,random_forest,grouped,Channel and PHY,0.00022522523413114995,0.0002252252341311503,5,4.504504682623006e-05
+E5 mixed same,multi,random_forest,grouped,Joint activity,0.0015849955215822,0.0015849955215822024,6,0.0002641659202637004
+E5 mixed same,multi,random_forest,grouped,PDU role,0.09745093774529404,0.09745093774529419,6,0.016241822957549033
+E5 mixed same,multi,random_forest,grouped,Payload dynamics,0.005434504185367983,0.0054345041853679915,3,0.0018115013951226638
+E5 mixed same,multi,random_forest,grouped,Payload shape,0.0728970516476919,0.07289705164769202,3,0.024299017215897337
+E5 mixed same,multi,random_forest,grouped,Shape and session span,0.3177823808845087,0.3177823808845092,9,0.03530915343161214
+E5 mixed same,multi,random_forest,grouped,Timing,0.4500244007296637,0.45002440072966443,5,0.09000488014593289
+E5 mixed same,multi,random_forest,packet,Burst microstructure,0.06274905191101761,0.0627490519110177,4,0.015687262977754426
+E5 mixed same,multi,random_forest,packet,Channel and PHY,0.00011907319121399504,0.00011907319121399523,5,2.3814638242799045e-05
+E5 mixed same,multi,random_forest,packet,Joint activity,0.0021634126571721,0.0021634126571721036,6,0.0003605687761953506
+E5 mixed same,multi,random_forest,packet,PDU role,0.12204992718302671,0.1220499271830269,6,0.020341654530504485
+E5 mixed same,multi,random_forest,packet,Payload dynamics,0.003628841289591352,0.0036288412895913577,3,0.0012096137631971192
+E5 mixed same,multi,random_forest,packet,Payload shape,0.092253450239494,0.09225345023949413,3,0.03075115007983138
+E5 mixed same,multi,random_forest,packet,Shape and session span,0.3100795996490751,0.3100795996490756,9,0.03445328884989729
+E5 mixed same,multi,random_forest,packet,Timing,0.40695664387940766,0.4069566438794083,5,0.08139132877588165
+E5 mixed same,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.0164923921350654,0.02520720615485873,4,0.006301801538714682
+E5 mixed same,multi,stochastic_gradient_descent,grouped,Channel and PHY,0.00010942819426098539,0.0001672516048187966,5,3.345032096375932e-05
+E5 mixed same,multi,stochastic_gradient_descent,grouped,Joint activity,-7.816299590093223e-05,-0.0001194654320137752,6,-1.99109053356292e-05
+E5 mixed same,multi,stochastic_gradient_descent,grouped,PDU role,0.257217049954839,0.39313418888281315,6,0.06552236481380219
+E5 mixed same,multi,stochastic_gradient_descent,grouped,Payload dynamics,-0.0005315083721253431,-0.000812364937692149,3,-0.00027078831256404967
+E5 mixed same,multi,stochastic_gradient_descent,grouped,Payload shape,0.1762662405335924,0.26940782312744593,3,0.08980260770914865
+E5 mixed same,multi,stochastic_gradient_descent,grouped,Shape and session span,0.1930573890085452,0.2950716527113341,9,0.03278573919014824
+E5 mixed same,multi,stochastic_gradient_descent,grouped,Timing,0.011130410616271654,0.017011877518729346,5,0.0034023755037458693
+E5 mixed same,multi,stochastic_gradient_descent,packet,Burst microstructure,0.0511733468088689,0.07427987563828012,4,0.01856996890957003
+E5 mixed same,multi,stochastic_gradient_descent,packet,Channel and PHY,9.75203241221888e-05,0.00014155410970199673,5,2.8310821940399347e-05
+E5 mixed same,multi,stochastic_gradient_descent,packet,Joint activity,7.978935610003835e-05,0.0001158169988471836,6,1.9302833141197266e-05
+E5 mixed same,multi,stochastic_gradient_descent,packet,PDU role,0.2928375754674327,0.42506382803492,6,0.07084397133915334
+E5 mixed same,multi,stochastic_gradient_descent,packet,Payload dynamics,-4.610051685758514e-05,-6.691648822250541e-05,3,-2.2305496074168472e-05
+E5 mixed same,multi,stochastic_gradient_descent,packet,Payload shape,0.13999131182566918,0.2032022113325646,3,0.06773407044418821
+E5 mixed same,multi,stochastic_gradient_descent,packet,Shape and session span,0.19153700896300438,0.27802256629879746,9,0.03089139625542194
+E5 mixed same,multi,stochastic_gradient_descent,packet,Timing,0.013209571176538568,0.019174147586888745,5,0.003834829517377749
+E6 mixed diff,binary,multi_layer_perceptron,grouped,Burst microstructure,0.21922062745333018,0.3685723209922573,4,0.09214308024806432
+E6 mixed diff,binary,multi_layer_perceptron,grouped,Channel and PHY,-0.0038534144368201654,-0.006478687335324955,5,-0.001295737467064991
+E6 mixed diff,binary,multi_layer_perceptron,grouped,Joint activity,0.0020645431935995,0.003471085205317779,6,0.0005785142008862964
+E6 mixed diff,binary,multi_layer_perceptron,grouped,PDU role,0.0970380247505465,0.1631485614392156,6,0.027191426906535934
+E6 mixed diff,binary,multi_layer_perceptron,grouped,Payload dynamics,0.007059599077098118,0.011869197015571832,3,0.00395639900519061
+E6 mixed diff,binary,multi_layer_perceptron,grouped,Payload shape,-2.9964342435004343e-06,-5.037859514669757e-06,3,-1.6792865048899192e-06
+E6 mixed diff,binary,multi_layer_perceptron,grouped,Shape and session span,0.2512659934677729,0.42244970956739947,9,0.04693885661859994
+E6 mixed diff,binary,multi_layer_perceptron,grouped,Timing,0.0181344200401519,0.030489125780238047,5,0.006097825156047609
+E6 mixed diff,binary,multi_layer_perceptron,packet,Burst microstructure,0.2124409321828883,0.27986606270237263,4,0.06996651567559316
+E6 mixed diff,binary,multi_layer_perceptron,packet,Channel and PHY,0.0024127086525278,0.0031784612508177043,5,0.0006356922501635409
+E6 mixed diff,binary,multi_layer_perceptron,packet,Joint activity,0.0080187081686958,0.010563709451247688,6,0.0017606182418746146
+E6 mixed diff,binary,multi_layer_perceptron,packet,PDU role,0.1173098943633575,0.154542055121657,6,0.025757009186942834
+E6 mixed diff,binary,multi_layer_perceptron,packet,Payload dynamics,0.0139811305539874,0.01841850306373052,3,0.006139501021243506
+E6 mixed diff,binary,multi_layer_perceptron,packet,Payload shape,0.0477929199258122,0.06296157801252678,3,0.02098719267084226
+E6 mixed diff,binary,multi_layer_perceptron,packet,Shape and session span,0.3247818724296421,0.42786210237364825,9,0.047540233597072025
+E6 mixed diff,binary,multi_layer_perceptron,packet,Timing,0.0323425530199173,0.04260752802399948,5,0.008521505604799896
+E6 mixed diff,binary,random_forest,grouped,Burst microstructure,0.1593892843391072,0.15938928433910748,4,0.03984732108477687
+E6 mixed diff,binary,random_forest,grouped,Channel and PHY,0.0005260248886210851,0.000526024888621086,5,0.00010520497772421721
+E6 mixed diff,binary,random_forest,grouped,Joint activity,0.0010388710332979,0.001038871033297902,6,0.000173145172216317
+E6 mixed diff,binary,random_forest,grouped,PDU role,0.0714337595184812,0.07143375951848133,6,0.011905626586413554
+E6 mixed diff,binary,random_forest,grouped,Payload dynamics,0.0026371130749289,0.0026371130749289046,3,0.0008790376916429682
+E6 mixed diff,binary,random_forest,grouped,Payload shape,0.0234402758044323,0.02344027580443234,3,0.007813425268144113
+E6 mixed diff,binary,random_forest,grouped,Shape and session span,0.2982488323445344,0.298248832344535,9,0.03313875914939277
+E6 mixed diff,binary,random_forest,grouped,Timing,0.4432858389965952,0.44328583899659596,5,0.08865716779931919
+E6 mixed diff,binary,random_forest,packet,Burst microstructure,0.1594303320692998,0.15943033206930007,4,0.03985758301732502
+E6 mixed diff,binary,random_forest,packet,Channel and PHY,0.0006767385568030854,0.0006767385568030866,5,0.00013534771136061732
+E6 mixed diff,binary,random_forest,packet,Joint activity,0.0009475411385557761,0.0009475411385557778,6,0.00015792352309262965
+E6 mixed diff,binary,random_forest,packet,PDU role,0.07577527546,0.07577527546000014,6,0.012629212576666689
+E6 mixed diff,binary,random_forest,packet,Payload dynamics,0.0035815985717690003,0.0035815985717690068,3,0.0011938661905896689
+E6 mixed diff,binary,random_forest,packet,Payload shape,0.0293233170705767,0.02932331707057675,3,0.009774439023525584
+E6 mixed diff,binary,random_forest,packet,Shape and session span,0.2827127819315839,0.2827127819315844,9,0.0314125313257316
+E6 mixed diff,binary,random_forest,packet,Timing,0.44755241520141,0.44755241520141076,5,0.08951048304028215
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,Burst microstructure,0.066895394480568,0.11371016006010216,4,0.02842754001502554
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,Channel and PHY,6.891798759465217e-05,0.0001171482052129083,5,2.342964104258166e-05
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,Joint activity,-0.0014188116141792316,-0.0024117250073219464,6,-0.0004019541678869911
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,PDU role,0.2289560423096513,0.3891841646186958,6,0.0648640274364493
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,Payload dynamics,-0.0011296557097055173,-0.0019202118854495466,3,-0.0006400706284831822
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,Payload shape,0.14916848949749761,0.25355965008340436,3,0.08451988336113479
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,Shape and session span,0.14308422976657745,0.2432175009231788,9,0.02702416676924209
+E6 mixed diff,binary,stochastic_gradient_descent,grouped,Timing,0.0001243520210946647,0.00021137610940584234,5,4.2275221881168465e-05
+E6 mixed diff,binary,stochastic_gradient_descent,packet,Burst microstructure,0.07972260301588599,0.1278316817344891,4,0.03195792043362228
+E6 mixed diff,binary,stochastic_gradient_descent,packet,Channel and PHY,6.451092653914082e-06,1.034404286586729e-05,5,2.068808573173458e-06
+E6 mixed diff,binary,stochastic_gradient_descent,packet,Joint activity,-0.0025191516813156,-0.004039348739060488,6,-0.0006732247898434147
+E6 mixed diff,binary,stochastic_gradient_descent,packet,PDU role,0.2578259817756634,0.41341260318182693,6,0.06890210053030449
+E6 mixed diff,binary,stochastic_gradient_descent,packet,Payload dynamics,0.0004467381662769749,0.0007163249684507667,3,0.0002387749894835889
+E6 mixed diff,binary,stochastic_gradient_descent,packet,Payload shape,0.1477058301749859,0.23683979146409534,3,0.07894659715469844
+E6 mixed diff,binary,stochastic_gradient_descent,packet,Shape and session span,0.13789049270220202,0.22110133024391299,9,0.02456681447154589
+E6 mixed diff,binary,stochastic_gradient_descent,packet,Timing,5.4834287557670516e-05,8.792436435891121e-05,5,1.7584872871782242e-05
+E6 mixed diff,multi,multi_layer_perceptron,grouped,Burst microstructure,0.252878075090642,0.32570211222217493,4,0.08142552805554373
+E6 mixed diff,multi,multi_layer_perceptron,grouped,Channel and PHY,-0.0016959817816796,-0.002184392017320504,5,-0.00043687840346410075
+E6 mixed diff,multi,multi_layer_perceptron,grouped,Joint activity,0.0012600005992869,0.0016228566135749439,6,0.00027047610226249065
+E6 mixed diff,multi,multi_layer_perceptron,grouped,PDU role,0.062304857219908305,0.08024746151263361,6,0.013374576918772267
+E6 mixed diff,multi,multi_layer_perceptron,grouped,Payload dynamics,0.0200776076469001,0.02585957369621503,3,0.008619857898738344
+E6 mixed diff,multi,multi_layer_perceptron,grouped,Payload shape,0.0328903604710395,0.042362153671592545,3,0.014120717890530848
+E6 mixed diff,multi,multi_layer_perceptron,grouped,Shape and session span,0.3962889161897341,0.5104125259058859,9,0.05671250287843177
+E6 mixed diff,multi,multi_layer_perceptron,grouped,Timing,0.0107092559853774,0.01379331637792298,5,0.0027586632755845957
+E6 mixed diff,multi,multi_layer_perceptron,packet,Burst microstructure,0.240966051124909,0.24655524642158208,4,0.06163881160539552
+E6 mixed diff,multi,multi_layer_perceptron,packet,Channel and PHY,0.0037109910491087,0.0037970672976957785,5,0.0007594134595391557
+E6 mixed diff,multi,multi_layer_perceptron,packet,Joint activity,0.012905410853963,0.013204751202156752,6,0.0022007918670261255
+E6 mixed diff,multi,multi_layer_perceptron,packet,PDU role,0.1443964196435768,0.14774568725102893,6,0.024624281208504822
+E6 mixed diff,multi,multi_layer_perceptron,packet,Payload dynamics,0.029647609063785003,0.030335283847694763,3,0.010111761282564921
+E6 mixed diff,multi,multi_layer_perceptron,packet,Payload shape,0.059608096121280305,0.060990702878246233,3,0.020330234292748744
+E6 mixed diff,multi,multi_layer_perceptron,packet,Shape and session span,0.4629868558987173,0.4737258124667908,9,0.05263620138519898
+E6 mixed diff,multi,multi_layer_perceptron,packet,Timing,0.023109426659140002,0.02364544863480463,5,0.004729089726960926
+E6 mixed diff,multi,random_forest,grouped,Burst microstructure,0.1045361684321722,0.10453616843217234,4,0.026134042108043085
+E6 mixed diff,multi,random_forest,grouped,Channel and PHY,0.00010680801446109353,0.00010680801446109367,5,2.1361602892218734e-05
+E6 mixed diff,multi,random_forest,grouped,Joint activity,0.0006746510107972197,0.0006746510107972206,6,0.0001124418351328701
+E6 mixed diff,multi,random_forest,grouped,PDU role,0.0628689226126209,0.06286892261262099,6,0.010478153768770164
+E6 mixed diff,multi,random_forest,grouped,Payload dynamics,0.00864826459521,0.008648264595210012,3,0.0028827548650700043
+E6 mixed diff,multi,random_forest,grouped,Payload shape,0.088687624605538,0.08868762460553813,3,0.029562541535179374
+E6 mixed diff,multi,random_forest,grouped,Shape and session span,0.2953350563287435,0.2953350563287439,9,0.03281500625874932
+E6 mixed diff,multi,random_forest,grouped,Timing,0.4391425044004557,0.4391425044004563,5,0.08782850088009127
+E6 mixed diff,multi,random_forest,packet,Burst microstructure,0.11027183236799169,0.11027183236799186,4,0.027567958091997965
+E6 mixed diff,multi,random_forest,packet,Channel and PHY,0.0006015123857990161,0.0006015123857990171,5,0.00012030247715980342
+E6 mixed diff,multi,random_forest,packet,Joint activity,0.0007097257129124369,0.000709725712912438,6,0.00011828761881873966
+E6 mixed diff,multi,random_forest,packet,PDU role,0.053448286282012404,0.05344828628201249,6,0.008908047713668748
+E6 mixed diff,multi,random_forest,packet,Payload dynamics,0.0092857050138973,0.009285705013897314,3,0.003095235004632438
+E6 mixed diff,multi,random_forest,packet,Payload shape,0.0822998954759006,0.08229989547590072,3,0.027433298491966907
+E6 mixed diff,multi,random_forest,packet,Shape and session span,0.3037913231097693,0.3037913231097698,9,0.033754591456641087
+E6 mixed diff,multi,random_forest,packet,Timing,0.4395917196517157,0.43959171965171634,5,0.08791834393034327
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,Burst microstructure,0.1392083420729332,0.20925330378617948,4,0.05231332594654487
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,Channel and PHY,0.001195577263057,0.0017971515823041943,5,0.00035943031646083886
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,Joint activity,-0.0057591466155270995,-0.008656955742326562,6,-0.001442825957054427
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,PDU role,0.1502801666017439,0.22589609851453482,6,0.03764934975242247
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,Payload dynamics,0.0028645911365475,0.004305957174643485,3,0.0014353190582144949
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,Payload shape,0.144814670542055,0.2176805484240017,3,0.07256018280800057
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,Shape and session span,0.212110088994097,0.3188367609833436,9,0.03542630677592707
+E6 mixed diff,multi,stochastic_gradient_descent,grouped,Timing,0.014788901207563048,0.02223017953499273,5,0.004446035906998546
+E6 mixed diff,multi,stochastic_gradient_descent,packet,Burst microstructure,0.1610337875977743,0.2283891598122547,4,0.05709728995306367
+E6 mixed diff,multi,stochastic_gradient_descent,packet,Channel and PHY,-0.0003386823643253702,-0.0004803425528604305,5,-9.606851057208609e-05
+E6 mixed diff,multi,stochastic_gradient_descent,packet,Joint activity,-0.002096605112490871,-0.0029735491367557324,6,-0.0004955915227926221
+E6 mixed diff,multi,stochastic_gradient_descent,packet,PDU role,0.193681154745585,0.2746918945625224,6,0.045781982427087066
+E6 mixed diff,multi,stochastic_gradient_descent,packet,Payload dynamics,0.0018740424159341,0.0026578954591615946,3,0.0008859651530538649
+E6 mixed diff,multi,stochastic_gradient_descent,packet,Payload shape,0.12099024272236111,0.17159665864570858,3,0.057198886215236194
+E6 mixed diff,multi,stochastic_gradient_descent,packet,Shape and session span,0.2136198693653738,0.3029703468530703,9,0.033663371872563366
+E6 mixed diff,multi,stochastic_gradient_descent,packet,Timing,0.0138859769373436,0.019694044667282504,5,0.003938808933456501

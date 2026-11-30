@@ -1,6 +1,6 @@
 """Generate fig_feature_map.pdf.
 
-The figure maps the 42 BLE features onto one advertising PDU and onto the
+The figure maps the 41 BLE features onto one advertising PDU and onto the
 capture timeline. It is drawn entirely with matplotlib primitives, so the
 output is a vector PDF with selectable text and no external images.
 
@@ -90,12 +90,12 @@ txt(0.72, 6.16, "IAT", 8.5, color=GREY, ha="center")
 # timing and joint activity (top right)
 # ----------------------------------------------------------------------------
 rbox(3.57, 5.93, 7.85, 1.10, FILL_TOP, rounding=0.08)
-txt(3.88, 6.85, "Timing and joint activity  (16 features)", 11.5, "bold")
+txt(3.88, 6.85, "Timing and joint activity  (15 features)", 11.5, "bold")
 timing_lines = [
     "iat_median, iat_mean, iat_std, iat_deviation, is_burst_iat,",
     "packets_within_2ms / 25ms / 100ms / 1s,",
     "bin_total_packets, bin_distinct_sources, coactive_packets_in_bin,",
-    "coactive_sources_in_bin, coactive_density, is_solo_bin, bin_sync_flips",
+    "coactive_sources_in_bin, coactive_density, is_solo_bin",
 ]
 y = 6.60
 for line in timing_lines:
@@ -207,7 +207,7 @@ family_box(7.75, 3.68, "Payload shape and dynamics  (6)", [
 # footer
 # ----------------------------------------------------------------------------
 txt(0.24, 0.52,
-    "42 features in total. Every feature is computed per packet or per source within a single capture;",
+    "41 features in total. Every feature is computed per packet or per source within a single capture;",
     8.5, color=GREY)
 txt(0.24, 0.36,
     "none of them uses the group label, and RSSI is not among them.",

@@ -123,7 +123,7 @@ FAMILIES = [  # (family, [(feature, added in this thesis)]) in the order of the 
     ('Burst microstructure', [(f, False) for f in ['packets_within_2ms', 'packets_within_25ms', 'packets_within_100ms',
                                                    'packets_within_1s']]),
     ('Joint activity', [(f, True) for f in ['bin_total_packets', 'bin_distinct_sources', 'coactive_packets_in_bin',
-                                            'coactive_sources_in_bin', 'coactive_density', 'is_solo_bin', 'bin_sync_flips']]),
+                                            'coactive_sources_in_bin', 'coactive_density', 'is_solo_bin']]),
     ('Payload dynamics', [(f, True) for f in ['payload_changed', 'payload_sync_in_bin', 'payload_sync_density']]),
     ('Timing', [(f, True) for f in ['iat_median', 'iat_mean', 'iat_std', 'iat_deviation', 'is_burst_iat']]),
     ('Shape and session span', [(f, False) for f in ['len_ad_type_binned', 'len_data_binned', 'time_start_end_binned',
@@ -136,7 +136,7 @@ NEW = COL[1]
 
 def feature_map():
     fam = dict(FAMILIES)
-    assert sum(len(v) for v in fam.values()) == 42 and sum(n for v in fam.values() for _, n in v) == 17
+    assert sum(len(v) for v in fam.values()) == 41 and sum(n for v in fam.values() for _, n in v) == 16
     fig, ax = plt.subplots(figsize=(12, 8.4))
     ax.set_xlim(0, 120); ax.set_ylim(0, 84); ax.axis('off')
 
@@ -230,8 +230,8 @@ def feature_map():
     box(xs[3], y2, w, 20.5, 'Shape and session span', (xs[3] + w / 2, y2 + 20.5), (pos['AdvData'][0] + aw * 0.85, py - 6.2))
 
     # legend
-    ax.text(119, 83, '42 features: 25 from the foundational work,', fontsize=7.5, color=INK, ha='right', va='top')
-    ax.text(119, 80.6, '17 added in this thesis (bold, orange)', fontsize=7.5, color=NEW, weight='bold', ha='right', va='top')
+    ax.text(119, 83, '41 features: 25 from the foundational work,', fontsize=7.5, color=INK, ha='right', va='top')
+    ax.text(119, 80.6, '16 added in this thesis (bold, orange)', fontsize=7.5, color=NEW, weight='bold', ha='right', va='top')
     save(fig, 'design', 'fig_feature_map.pdf')
 
 
