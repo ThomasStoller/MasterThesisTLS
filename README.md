@@ -22,7 +22,7 @@ group against background traffic (a binary task):
 This repository started as a copy of the BLEGroupID repository. The notebooks of the preceding
 theses are kept unchanged in `code/archive/` for reference. Everything in `code/thesis/` was
 written or extended for this thesis: three classes instead of two (background, group 1, group 2),
-17 new features, 10 hour captures, the per-source split, the binary/three-class comparison, the
+16 new features, 10 hour captures, the per-source split, the binary/three-class comparison, the
 per-source majority vote, significance tests, feature family ablation and the error analysis.
 
 ## The six experiments
@@ -50,7 +50,7 @@ split into two hour blocks); evaluation uses a separate two hour capture in a un
   (0 background, 1, 2), `group_label_multi` (0/1/2) and `group_label_bin` (0 background, 1 any group).
 * **Models:** random forest (50 trees, balanced class weights), multi-layer perceptron and SGD,
   all with fixed hyperparameters and seed 1 for every experiment.
-* **Features:** 42 features in eight families (PDU role, channel and PHY, payload shape, burst
+* **Features:** 41 features in eight families (PDU role, channel and PHY, payload shape, burst
   microstructure, joint activity, payload dynamics, timing, shape and session span). Payload
   content and RSSI are excluded.
 * **Evaluation:** macro F1 (main metric, chance level 0.33 for three classes), MCC, AUC-PR and per
@@ -62,15 +62,15 @@ split into two hour blocks); evaluation uses a separate two hour capture in a un
 
 | Experiment | Three-class macro F1 [95 % CI] | Binary macro F1 [95 % CI] | Three-class, in domain |
 |---|---|---|---|
-| E1 apple same | 0.38 [0.36, 0.41] | 0.64 [0.61, 0.67] | 0.91 |
-| E2 apple diff | 0.49 [0.43, 0.55] | 0.56 [0.53, 0.58] | 0.89 |
-| E3 samsung same | 0.47 [0.43, 0.51] | 0.68 [0.64, 0.73] | 0.97 |
-| E4 samsung diff | 0.57 [0.54, 0.60] | 0.71 [0.70, 0.73] | 1.00 |
-| E5 mixed same | 0.39 [0.37, 0.42] | 0.61 [0.59, 0.64] | 0.90 |
-| E6 mixed diff | 0.54 [0.49, 0.59] | 0.62 [0.60, 0.65] | 0.91 |
+| E1 apple same | 0.39 [0.36, 0.41] | 0.61 [0.58, 0.64] | 0.91 |
+| E2 apple diff | 0.51 [0.44, 0.57] | 0.59 [0.56, 0.62] | 0.89 |
+| E3 samsung same | 0.47 [0.43, 0.52] | 0.71 [0.67, 0.75] | 0.97 |
+| E4 samsung diff | 0.61 [0.58, 0.64] | 0.70 [0.68, 0.72] | 1.00 |
+| E5 mixed same | 0.36 [0.34, 0.38] | 0.64 [0.62, 0.67] | 0.90 |
+| E6 mixed diff | 0.53 [0.49, 0.58] | 0.65 [0.63, 0.67] | 0.91 |
 
 In domain the groups are separated almost perfectly; after the transfer to the university capture
-the scores drop by 0.37 to 0.53. The different-distance experiments transfer better in all three
+the scores drop by 0.37 to 0.54. The different-distance experiments transfer better in all three
 pairs. Full tables: [`code/thesis/analysis/results/`](code/thesis/analysis/results/), all runs:
 [`code/thesis/modeling/results_summary.csv`](code/thesis/modeling/results_summary.csv).
 
