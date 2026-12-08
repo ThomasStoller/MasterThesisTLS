@@ -401,8 +401,9 @@ def block_variability():
     ax.axhline(CHANCE, ls='--', lw=1, color=INK2, zorder=1)
     ax.set_xticks(range(len(EXP)), TICKS)
     style(ax, 'Macro F1')
-    ax.set_title('Random forest trained on four blocks, tested on the fifth block and on the university capture\n'
-                 '(one marker per left out block, line: mean)', fontsize=9, color=INK, loc='left')
+    ax.set_title('Random forest trained on all but one block, tested on the left out block and on the university capture\n'
+                 '(E1 to E4: four training blocks; E5 and E6: two; one marker per left out block, line: mean)',
+                 fontsize=9, color=INK, loc='left')
     ax.legend(loc='lower left', fontsize=8, ncol=2)
     fig.tight_layout()
     save(fig, 'analysis', 'fig_block_variability.pdf')
