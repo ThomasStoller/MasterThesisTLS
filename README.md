@@ -94,7 +94,7 @@ code/
   archive/                     earlier and superseded work, kept for reference (not used in the thesis)
     labeling/  modeling/       first experiment, apartment runs, 8 h runs, notebooks of the preceding theses
     ablation/                  early single-feature ablation study
-plots/                         plots of the preceding theses
+plots/                         thesis plots (`Thesis/`) and earlier plots (`Archive/`)
 data/                          raw and labelled captures (not in git, see below)
 ```
 
@@ -186,8 +186,9 @@ Run them top to bottom in any order after the modelling notebooks:
 
 Tables are written to `code/thesis/analysis/results/`, figures (pdf) to `results/figures/`.
 
-## Status (November 2026)
+## Status (December 2026)
 
 * Done: labelling and modelling of E1-E6 (after a label correction pass), binary task, majority
-  vote, all analysis notebooks.
-* Open: thesis text (results, evaluation, conclusion), final presentation.
+  vote, all analysis notebooks, and the thesis text. The thesis text was submitted before the
+  2 January deadline.
+* Open: final presentation.
