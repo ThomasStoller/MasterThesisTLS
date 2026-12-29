@@ -191,4 +191,4 @@ Tables are written to `code/thesis/analysis/results/`, figures (pdf) to `results
 * Done: labelling and modelling of E1-E6 (after a label correction pass), binary task, majority
   vote, all analysis notebooks, and the thesis text. The thesis text was submitted before the
   2 January deadline.
-* Open: final presentation.
+* Open: final presentation, planned for 6 January 2027.
